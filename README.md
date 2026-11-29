@@ -6,18 +6,18 @@
 
 ## 最新リサーチ
 <!--LATEST-->
-**最終更新: 2026-11-28**
+**最終更新: 2026-11-29**
 
-> 今日のAI界隈では、Hugging Faceが動画生成AI「LTX-2.5」を発表し、コンテンツ制作の効率化に新たな選択肢を提供しました。また、LinkedIn向けのAIエージェントや思考を可視化するAIキャンバスなど、副業やSNSマーケティングに直結する実用的なAIツールが注目を集めています。AIの基盤技術では、光を活用した新チップの開発も進んでおり、将来的なAIの省エネ化に期待が寄せられます。
+> 今日のAIニュースでは、SamsungがAIを活用した写真編集機能のテストを開始し、コンテンツ制作の効率化に新たな可能性を示しました。また、AnthropicがClaudeの「仕事妨害」疑惑を否定するなど、主要AIモデルの信頼性に関する議論も続いています。さらに、OpenAIとAppleの法廷闘争や、日本のSakana AIの動向など、AI業界の競争と発展に関する話題も注目されています。
 
-- [News][🟢一次] Hugging Faceが動画生成AI「LTX-2.5」発表 — https://huggingface.co/blog/video-trainium3
-- [ProductHunt][🟡二次] LinkedIn向けAIエージェント「Depost AI」登場 — https://www.producthunt.com/products/depost-ai
-- [News][🟡二次] AndroidのAIウィジェットでスマホを効率化 — https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini
-- [ProductHunt][🟡二次] 思考を可視化するAIキャンバス「Woomool」 — https://www.producthunt.com/products/woomool
-- [News][🟡二次] 光でAIモデルを動かす新チップが登場 — https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light
-- [News][🟡二次] AIが数学の難問「リーマン予想」を証明か — https://wired.jp/article/ai-riemann-hypothesis-proof-claim-meaning
+- [News][🟡二次] Anthropic、Claudeの「仕事妨害」疑惑を否定 — https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work
+- [News][🟡二次] Samsung、撮影済み写真の角度変更AIをテスト — https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera
+- [News][🟡二次] OpenAIがAppleを逆提訴、不当な圧力と主張 — https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors
+- [News][🟡二次] Sakana AI、国産モデルは国益以上に重要と語る — https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security
+- [ProductHunt][🟡二次] OpenCrawl：コーディングAIエージェントのマルチプレイ — https://www.producthunt.com/products/opencrawl
+- [ProductHunt][🟡二次] Stacktrace：AIエージェントのリアルタイム制御 — https://www.producthunt.com/products/stacktrace
 
-全文: [`news/2026-11-28.md`](news/2026-11-28.md)
+全文: [`news/2026-11-29.md`](news/2026-11-29.md)
 <!--/LATEST-->
 
 ---
