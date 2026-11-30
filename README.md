@@ -6,18 +6,16 @@
 
 ## 最新リサーチ
 <!--LATEST-->
-**最終更新: 2026-11-29**
+**最終更新: 2026-11-30**
 
-> 今日のAIニュースでは、SamsungがAIを活用した写真編集機能のテストを開始し、コンテンツ制作の効率化に新たな可能性を示しました。また、AnthropicがClaudeの「仕事妨害」疑惑を否定するなど、主要AIモデルの信頼性に関する議論も続いています。さらに、OpenAIとAppleの法廷闘争や、日本のSakana AIの動向など、AI業界の競争と発展に関する話題も注目されています。
+> 今日のAIニュースでは、AIの倫理的な利用に関する具体的な事例が報じられ、その適切な活用が改めて問われています。また、スマートコンタクトレンズのような身体装着型技術の進展は、AIが私たちの生活にさらに深く統合される未来を示唆しています。AI業界のリーダーが議会で証言するなど、技術の進化と並行して規制や倫理に関する議論も活発化しています。
 
-- [News][🟡二次] Anthropic、Claudeの「仕事妨害」疑惑を否定 — https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work
-- [News][🟡二次] Samsung、撮影済み写真の角度変更AIをテスト — https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera
-- [News][🟡二次] OpenAIがAppleを逆提訴、不当な圧力と主張 — https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors
-- [News][🟡二次] Sakana AI、国産モデルは国益以上に重要と語る — https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security
-- [ProductHunt][🟡二次] OpenCrawl：コーディングAIエージェントのマルチプレイ — https://www.producthunt.com/products/opencrawl
-- [ProductHunt][🟡二次] Stacktrace：AIエージェントのリアルタイム制御 — https://www.producthunt.com/products/stacktrace
+- [News][🟡二次] AI悪用でデートを秘密録音、倫理問題に警鐘 — https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates
+- [News][🟡二次] スマートコンタクトレンズなど身体装着型技術が進展 — https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body
+- [News][🟡二次] Nvidia CEO、今週議会で証言へ — https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week
+- [News][🟡二次] インドのAIスタートアップRocketが閉鎖 — https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down
 
-全文: [`news/2026-11-29.md`](news/2026-11-29.md)
+全文: [`news/2026-11-30.md`](news/2026-11-30.md)
 <!--/LATEST-->
 
 ---
