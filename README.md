@@ -6,16 +6,22 @@
 
 ## 最新リサーチ
 <!--LATEST-->
-**最終更新: 2026-11-30**
+**最終更新: 2026-12-01**
 
-> 今日のAIニュースでは、AIの倫理的な利用に関する具体的な事例が報じられ、その適切な活用が改めて問われています。また、スマートコンタクトレンズのような身体装着型技術の進展は、AIが私たちの生活にさらに深く統合される未来を示唆しています。AI業界のリーダーが議会で証言するなど、技術の進化と並行して規制や倫理に関する議論も活発化しています。
+> 今週は、AIのプライバシーと実用性に関する重要な進展が目立ちました。Googleはユーザーが検索履歴のAI学習利用を制御できる新設定を導入し、プライバシー保護を強化。また、1770億パラメータのLLMがスマートフォンで動作可能になるなど、モバイルおよびローカルAIの進化が加速しています。AIエージェントがソフトウェア開発やプロフェッショナル業務の効率化に貢献する可能性も示され、AIの活用範囲がさらに広がっています。
 
-- [News][🟡二次] AI悪用でデートを秘密録音、倫理問題に警鐘 — https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates
-- [News][🟡二次] スマートコンタクトレンズなど身体装着型技術が進展 — https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body
-- [News][🟡二次] Nvidia CEO、今週議会で証言へ — https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week
-- [News][🟡二次] インドのAIスタートアップRocketが閉鎖 — https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down
+- [News][🟢一次] Google、検索履歴のAI学習利用を制御可能に — https://blog.google/products-and-platforms/products/search/search-services-history-controls
+- [Paper][🟢一次] 1770億LLMがスマホで稼働、100万トークン対応 — https://arxiv.org/abs/2611.41874v1
+- [News][🟢一次] NVIDIA、ローカルAIシステムでオープンソース活用を推進 — https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc
+- [News][🟢一次] Google、AIエージェントがソフトウェア開発を変革と発表 — https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan
+- [News][🟢一次] Hugging Face、小型で効率的なハイブリッドモデル「Olmicro」発表 — https://huggingface.co/blog/allenai/olmicro
+- [Paper][🟢一次] LLMが機密情報を無関係な出力から漏洩する可能性 — https://arxiv.org/abs/2611.41785v1
+- [Paper][🟢一次] LLMエージェントの業務活用を評価する新ベンチマーク — https://arxiv.org/abs/2611.41685v1
+- [Paper][🟢一次] AIのGUI操作効率は人間に匹敵するか？ — https://arxiv.org/abs/2611.41659v1
+- [News][🟢一次] Hugging Face、オープンソースAIの現状報告（2026年秋） — https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
+- [News][🟢一次] OpenAI技術活用、企業向けAIエージェント「Netomi」発表 — https://openai.com/business/customer-stories/netomi-2026
 
-全文: [`news/2026-11-30.md`](news/2026-11-30.md)
+全文: [`news/2026-12-01.md`](news/2026-12-01.md)
 <!--/LATEST-->
 
 ---
