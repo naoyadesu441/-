@@ -6,22 +6,20 @@
 
 ## 最新リサーチ
 <!--LATEST-->
-**最終更新: 2026-12-01**
+**最終更新: 2026-12-03**
 
-> 今週は、AIのプライバシーと実用性に関する重要な進展が目立ちました。Googleはユーザーが検索履歴のAI学習利用を制御できる新設定を導入し、プライバシー保護を強化。また、1770億パラメータのLLMがスマートフォンで動作可能になるなど、モバイルおよびローカルAIの進化が加速しています。AIエージェントがソフトウェア開発やプロフェッショナル業務の効率化に貢献する可能性も示され、AIの活用範囲がさらに広がっています。
+> OpenAI has expanded ChatGPT Plus with proactive assistants for everyday tasks, while also strengthening its enterprise capabilities through an expanded partnership with AWS. Meanwhile, major updates from Google DeepMind and various open-source initiatives continue to advance AI utility and automation.
 
-- [News][🟢一次] Google、検索履歴のAI学習利用を制御可能に — https://blog.google/products-and-platforms/products/search/search-services-history-controls
-- [Paper][🟢一次] 1770億LLMがスマホで稼働、100万トークン対応 — https://arxiv.org/abs/2611.41874v1
-- [News][🟢一次] NVIDIA、ローカルAIシステムでオープンソース活用を推進 — https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc
-- [News][🟢一次] Google、AIエージェントがソフトウェア開発を変革と発表 — https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan
-- [News][🟢一次] Hugging Face、小型で効率的なハイブリッドモデル「Olmicro」発表 — https://huggingface.co/blog/allenai/olmicro
-- [Paper][🟢一次] LLMが機密情報を無関係な出力から漏洩する可能性 — https://arxiv.org/abs/2611.41785v1
-- [Paper][🟢一次] LLMエージェントの業務活用を評価する新ベンチマーク — https://arxiv.org/abs/2611.41685v1
-- [Paper][🟢一次] AIのGUI操作効率は人間に匹敵するか？ — https://arxiv.org/abs/2611.41659v1
-- [News][🟢一次] Hugging Face、オープンソースAIの現状報告（2026年秋） — https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
-- [News][🟢一次] OpenAI技術活用、企業向けAIエージェント「Netomi」発表 — https://openai.com/business/customer-stories/netomi-2026
+- [News][🟢一次] ChatGPT Plusに日常のタスクをこなすアシスタント機能が追加 — https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+- [News][🟢一次] OpenAIとAWSが企業向けAIとサイバー防御で提携拡大 — https://openai.com/index/openai-aws-reinvent-2026
+- [News][🟢一次] Hugging Face、強化学習を活用したオープン視覚Webエージェント「MolmoWeb 2」発表 — https://huggingface.co/blog/allenai/molmoweb2
+- [News][🟢一次] NVIDIAとAWS、Vera RubinプラットフォームをAmazon EC2で一般提供開始 — https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai
+- [News][🟢一次] Google DeepMind、論文をデータセット化する「Google Antigravity」発表 — https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity
+- [News][🟢一次] Google DeepMind、がん研究を加速させる「CellGemma」を発表 — https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research
+- [News][🟢一次] Hugging Face、多言語評価ベンチマーク「EVA-Bench」を公開 — https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
+- [News][🟢一次] Microsoft、AI導入には単なるトレーニングではなく文化変革が必要と指摘 — https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training
 
-全文: [`news/2026-12-01.md`](news/2026-12-01.md)
+全文: [`news/2026-12-03.md`](news/2026-12-03.md)
 <!--/LATEST-->
 
 ---
