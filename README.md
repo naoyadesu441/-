@@ -6,20 +6,22 @@
 
 ## 最新リサーチ
 <!--LATEST-->
-**最終更新: 2026-12-03**
+**最終更新: 2026-12-04**
 
-> OpenAI has expanded ChatGPT Plus with proactive assistants for everyday tasks, while also strengthening its enterprise capabilities through an expanded partnership with AWS. Meanwhile, major updates from Google DeepMind and various open-source initiatives continue to advance AI utility and automation.
+> Google has announced major updates to the Gemini API, introducing mid-conversation instructions and expanding capabilities for developers. Meanwhile, OpenAI continues to secure complex workflows through new enterprise collaborations, and industry leaders are focusing on improving AI tool usability and practical deployment.
 
-- [News][🟢一次] ChatGPT Plusに日常のタスクをこなすアシスタント機能が追加 — https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
-- [News][🟢一次] OpenAIとAWSが企業向けAIとサイバー防御で提携拡大 — https://openai.com/index/openai-aws-reinvent-2026
-- [News][🟢一次] Hugging Face、強化学習を活用したオープン視覚Webエージェント「MolmoWeb 2」発表 — https://huggingface.co/blog/allenai/molmoweb2
-- [News][🟢一次] NVIDIAとAWS、Vera RubinプラットフォームをAmazon EC2で一般提供開始 — https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai
-- [News][🟢一次] Google DeepMind、論文をデータセット化する「Google Antigravity」発表 — https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity
-- [News][🟢一次] Google DeepMind、がん研究を加速させる「CellGemma」を発表 — https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research
-- [News][🟢一次] Hugging Face、多言語評価ベンチマーク「EVA-Bench」を公開 — https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
-- [News][🟢一次] Microsoft、AI導入には単なるトレーニングではなく文化変革が必要と指摘 — https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training
+- [News][🟢一次] Gemini APIに会話中の指示・ツール変更機能が追加 — https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates
+- [News][🟢一次] OpenAIとIntuitが複雑な業務の安全性を高めるNightFalconを発表 — https://openai.com/business/customer-stories/intuit
+- [News][🟢一次] ホリデーシーズンに向けたGeminiの活用トレンドとプロンプト例 — https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026
+- [News][🟢一次] Apple、インタラクティブな動画生成を実現する「FastFrames」発表 — https://machinelearning.apple.com/research/fastframes-video-generation
+- [News][🟢一次] Google、医療AI開発者向けオープンモデル「MedGemma 2」を発表 — https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers
+- [News][🟢一次] Hugging Face、3次元空間の理解と連携を強化した「Molmo 3」公開 — https://huggingface.co/blog/allenai/molmo3
+- [News][🟢一次] Hugging Face、1B未満のエッジデバイス向けVLM「VisionPsy2」公開 — https://huggingface.co/blog/qvac/visionpsy2-blog
+- [News][🟢一次] Apple、T2I生成モデルの効率的な制御を実現する「HyperTransport」発表 — https://machinelearning.apple.com/research/hypertransport-amortized-conditioning
+- [News][🟢一次] OpenAIが解説する、AIの「アライメント（整合性）」の測定方法 — https://openai.com/index/how-we-measure-alignment
+- [News][🟢一次] Apple、統計的最適で高速な仮説選択アルゴリズムを発表 — https://machinelearning.apple.com/research/optimal-hypothesis-selection
 
-全文: [`news/2026-12-03.md`](news/2026-12-03.md)
+全文: [`news/2026-12-04.md`](news/2026-12-04.md)
 <!--/LATEST-->
 
 ---
