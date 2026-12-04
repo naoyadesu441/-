@@ -8,18 +8,18 @@
 <!--LATEST-->
 **最終更新: 2026-12-04**
 
-> Google has announced major updates to the Gemini API, introducing mid-conversation instructions and expanding capabilities for developers. Meanwhile, OpenAI continues to secure complex workflows through new enterprise collaborations, and industry leaders are focusing on improving AI tool usability and practical deployment.
+> 今週はOpenAIとIntuitによる業務自動化向けセキュリティ機能の発表や、Google Gemini APIの会話途中での指示変更機能など、実務で直接役立つプロダクトのアップデートが注目を集めました。一方で、医療特化型モデルやエージェント制御に関する最先端の研究も多数発表され、AIの実用性と応用範囲が着実に広がっています。
 
-- [News][🟢一次] Gemini APIに会話中の指示・ツール変更機能が追加 — https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates
-- [News][🟢一次] OpenAIとIntuitが複雑な業務の安全性を高めるNightFalconを発表 — https://openai.com/business/customer-stories/intuit
-- [News][🟢一次] ホリデーシーズンに向けたGeminiの活用トレンドとプロンプト例 — https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026
-- [News][🟢一次] Apple、インタラクティブな動画生成を実現する「FastFrames」発表 — https://machinelearning.apple.com/research/fastframes-video-generation
-- [News][🟢一次] Google、医療AI開発者向けオープンモデル「MedGemma 2」を発表 — https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers
-- [News][🟢一次] Hugging Face、3次元空間の理解と連携を強化した「Molmo 3」公開 — https://huggingface.co/blog/allenai/molmo3
-- [News][🟢一次] Hugging Face、1B未満のエッジデバイス向けVLM「VisionPsy2」公開 — https://huggingface.co/blog/qvac/visionpsy2-blog
-- [News][🟢一次] Apple、T2I生成モデルの効率的な制御を実現する「HyperTransport」発表 — https://machinelearning.apple.com/research/hypertransport-amortized-conditioning
-- [News][🟢一次] OpenAIが解説する、AIの「アライメント（整合性）」の測定方法 — https://openai.com/index/how-we-measure-alignment
-- [News][🟢一次] Apple、統計的最適で高速な仮説選択アルゴリズムを発表 — https://machinelearning.apple.com/research/optimal-hypothesis-selection
+- [News][🟢一次] OpenAIとIntuit、業務ワークフロー保護の新AI — https://openai.com/business/customer-stories/intuit
+- [News][🟢一次] Gemini API、会話途中の指示変更に対応 — https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates
+- [News][🟢一次] Hugging Face、オンデバイス向けQwen 4を発表 — https://huggingface.co/blog/qwen4
+- [News][🟢一次] Google、医療AI開発向けの「MedGemma 2」公開 — https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers
+- [News][🟢一次] 法律事務所ピルズベリー、AIで法務知見の活用を刷新 — https://openai.com/business/customer-stories/pillsbury
+- [News][🟢一次] NVIDIAが語る、医療現場でのAIエージェント活用 — https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare
+- [News][🟢一次] Hugging Face、3D理解を持つMolmo 3公開 — https://huggingface.co/blog/allenai/molmo3
+- [News][🟢一次] Googleが提案する、ホリデーシーズン向けGemini活用法 — https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026
+- [News][🟢一次] Google、11月の最新AIアップデート総まとめ — https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026
+- [News][🟢一次] OpenAIが明かす、AIのアライメント測定手法 — https://openai.com/index/how-we-measure-alignment
 
 全文: [`news/2026-12-04.md`](news/2026-12-04.md)
 <!--/LATEST-->
