@@ -6,22 +6,22 @@
 
 ## 最新リサーチ
 <!--LATEST-->
-**最終更新: 2026-12-04**
+**最終更新: 2026-12-05**
 
-> 今週はOpenAIとIntuitによる業務自動化向けセキュリティ機能の発表や、Google Gemini APIの会話途中での指示変更機能など、実務で直接役立つプロダクトのアップデートが注目を集めました。一方で、医療特化型モデルやエージェント制御に関する最先端の研究も多数発表され、AIの実用性と応用範囲が着実に広がっています。
+> OpenAIやGoogleなどの主要企業によるプロダクト・機能のアップデートが相次いで発表され、実務でのAI活用がさらに加速しています。特にカリフォルニア州でのChatGPT Enterprise普及支援など、社会全体への導入が進む動きが目立っています。
 
-- [News][🟢一次] OpenAIとIntuit、業務ワークフロー保護の新AI — https://openai.com/business/customer-stories/intuit
-- [News][🟢一次] Gemini API、会話途中の指示変更に対応 — https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates
-- [News][🟢一次] Hugging Face、オンデバイス向けQwen 4を発表 — https://huggingface.co/blog/qwen4
-- [News][🟢一次] Google、医療AI開発向けの「MedGemma 2」公開 — https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers
-- [News][🟢一次] 法律事務所ピルズベリー、AIで法務知見の活用を刷新 — https://openai.com/business/customer-stories/pillsbury
-- [News][🟢一次] NVIDIAが語る、医療現場でのAIエージェント活用 — https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare
-- [News][🟢一次] Hugging Face、3D理解を持つMolmo 3公開 — https://huggingface.co/blog/allenai/molmo3
-- [News][🟢一次] Googleが提案する、ホリデーシーズン向けGemini活用法 — https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026
-- [News][🟢一次] Google、11月の最新AIアップデート総まとめ — https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026
-- [News][🟢一次] OpenAIが明かす、AIのアライメント測定手法 — https://openai.com/index/how-we-measure-alignment
+- [News][🟢一次] 米カリフォルニア州、公共職員向けにChatGPT Enterpriseを拡充 — https://openai.com/index/expanding-ai-access-california-government
+- [News][🟡二次] Amazon、強力なオープンウェイトAIモデル「Ergo」を公開 — https://wired.jp/article/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date
+- [News][🟢一次] Sierra、Codexを活用して3ヶ月分の業務をわずか2日で完了 — https://openai.com/business/customer-stories/sierra-internal-ai-codex
+- [ProductHunt][🟡二次] Macアプリを指さすだけでAIエージェントが修正する「Loupe」 — https://www.producthunt.com/products/loupe-7
+- [ProductHunt][🟡二次] ClaudeやCodexのサブスクをアプリビルダー化する「Propello」 — https://www.producthunt.com/products/propello-2
+- [News][🟢一次] AWS、組織内のAIエージェントの利用状況を可視化する新機能 — https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization
+- [News][🟡二次] 米カリフォルニア州、チャットボットに疲れた顧客に人間の対応を義務化へ — https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent
+- [ProductHunt][🟡二次] アプリやAIエージェントから1行のコードでメール送信できる「1send」 — https://www.producthunt.com/products/1send
+- [News][🟢一次] Google Research、アノテーションなしで推論モデルを訓練する手法を発表 — https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales
+- [News][🟡二次] AIによる数学の誤りを検証するシステム「HumanLean」が登場 — https://www.wired.com/story/ai-generated-math-problems-humans-fix-it
 
-全文: [`news/2026-12-04.md`](news/2026-12-04.md)
+全文: [`news/2026-12-05.md`](news/2026-12-05.md)
 <!--/LATEST-->
 
 ---
