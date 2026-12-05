@@ -1,10 +1,13 @@
-# 海外AI最新トレンド「毎日リサーチ → 台本自動生成」システム
+# Daily AI news research → source-checked briefs → scripts
 
-海外で話題のAI最新情報を**毎日自動でリサーチ**し、「日本語要約＋裏取りステータス（一次ソース確認済みか）＋元リンク」に整理。さらにそのリサーチから **YouTube動画の台本まで自動生成**します。
+**[@mugiwara_naoya](https://x.com/mugiwara_naoya)**  
+X: [mugiwara_marketer_naoya (@mugiwara_naoya)](https://x.com/mugiwara_naoya)
 
-**完全無料・従量課金リスクゼロ**で動くよう設計しています（鍵不要の無料ソース＋Gemini無料枠＋公開リポジトリのGitHub Actions）。
+A two-stage pipeline that collects overseas AI news every day, writes **Japanese briefs with a source-check status and original links**, and can turn those briefs into **YouTube and Threads scripts**. It is designed for **zero incremental API cost**: key-free public sources, the Gemini free tier (billing left off), and GitHub Actions on a public repository.
 
-## 最新リサーチ
+> 日本語の要約: 海外のAIニュースを毎日自動で集め、一次ソースを確認した日本語要約と元リンクに整理し、そこから YouTube / Threads の台本を作るパイプラインです。従量課金のAPIは使わない設計です。
+
+## Latest research
 <!--LATEST-->
 **最終更新: 2026-12-05**
 
@@ -35,7 +38,7 @@
    → news/YYYY-MM-DD.md → Discord通知 ＋ Notion DB蓄積 ＋ git commit
 
 [Stage 2] 台本自動生成 — Claude Code Web Routine「⚡ ai-news-daily-cloud」（毎日 09:00 JST）
-   当日の news/*.md を読む → 裏取り済みを優先 → なおや式台本原則で台本化
+   当日の news/*.md を読む → 裏取り済みを優先 → `.claude/skills/` の台本原則で台本化
    → scripts/YYYY-MM-DD.md → commit
 ```
 
