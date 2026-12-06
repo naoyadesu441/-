@@ -9,22 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-05**
+**最終更新: 2026-12-06**
 
-> OpenAIやGoogleなどの主要企業によるプロダクト・機能のアップデートが相次いで発表され、実務でのAI活用がさらに加速しています。特にカリフォルニア州でのChatGPT Enterprise普及支援など、社会全体への導入が進む動きが目立っています。
+> 今週のAI界隈では、大手AI企業による暗号技術の脆弱性に関する共同声明が発表され、ネットセキュリティへの影響が注目を集めています。また、Appleによる画像とテキストを統合的に学習する新モデルの発表や、TSMCの巨大な半導体工場投資など、インフラ面での動きも活発化しています。
 
-- [News][🟢一次] 米カリフォルニア州、公共職員向けにChatGPT Enterpriseを拡充 — https://openai.com/index/expanding-ai-access-california-government
-- [News][🟡二次] Amazon、強力なオープンウェイトAIモデル「Ergo」を公開 — https://wired.jp/article/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date
-- [News][🟢一次] Sierra、Codexを活用して3ヶ月分の業務をわずか2日で完了 — https://openai.com/business/customer-stories/sierra-internal-ai-codex
-- [ProductHunt][🟡二次] Macアプリを指さすだけでAIエージェントが修正する「Loupe」 — https://www.producthunt.com/products/loupe-7
-- [ProductHunt][🟡二次] ClaudeやCodexのサブスクをアプリビルダー化する「Propello」 — https://www.producthunt.com/products/propello-2
-- [News][🟢一次] AWS、組織内のAIエージェントの利用状況を可視化する新機能 — https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization
-- [News][🟡二次] 米カリフォルニア州、チャットボットに疲れた顧客に人間の対応を義務化へ — https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent
-- [ProductHunt][🟡二次] アプリやAIエージェントから1行のコードでメール送信できる「1send」 — https://www.producthunt.com/products/1send
-- [News][🟢一次] Google Research、アノテーションなしで推論モデルを訓練する手法を発表 — https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales
-- [News][🟡二次] AIによる数学の誤りを検証するシステム「HumanLean」が登場 — https://www.wired.com/story/ai-generated-math-problems-humans-fix-it
+- [News][🟢一次] OpenAIとAnthropic、暗号技術の弱点について共同声明を発表 — https://openai.com/index/joint-statement-recent-advances-cryptography
+- [News][🟢一次] Apple、画像とテキストを統合学習する新モデル「CoRe」発表 — https://machinelearning.apple.com/research/core-contextual-representations
+- [News][🟡二次] TSMC、アリゾナ工場に100億ドル規模を追加投資 — https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips
+- [News][🟡二次] OpenAIの年間換算売上高が約500億ドルに到達と報道 — https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b
+- [News][🟡二次] カリフォルニア州、2027年から人間エージェントの要求を義務化 — https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent
+- [News][🟡二次] YouTube、完全AI生成トラックを収益化対象外に — https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts
+- [News][🟡二次] 仏教の智慧をAIに実装する「観想的AI」の試み — https://wired.jp/article/contemplative-ai-super-alignment
+- [News][🟡二次] 『ブレードランナー 2099』、生成AIを使わず世界観を構築 — https://wired.jp/article/blade-runner-2099-behind-the-scenes
+- [News][🟡二次] 暗号技術の脆弱性を巡るパニックと「Vagueposting」の実態 — https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic
+- [News][🟡二次] Nvidia、SEC提出書類で自社経営陣のガバナンス姿勢を指摘 — https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues
 
-全文: [`news/2026-12-05.md`](news/2026-12-05.md)
+全文: [`news/2026-12-06.md`](news/2026-12-06.md)
 <!--/LATEST-->
 
 ---
