@@ -9,22 +9,20 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-06**
+**最終更新: 2026-12-07**
 
-> 今週のAI界隈では、大手AI企業による暗号技術の脆弱性に関する共同声明が発表され、ネットセキュリティへの影響が注目を集めています。また、Appleによる画像とテキストを統合的に学習する新モデルの発表や、TSMCの巨大な半導体工場投資など、インフラ面での動きも活発化しています。
+> 直近のAI界隈では、音楽ストリーミングプラットフォームによるAI生成音楽の排除や収益化停止の動きが加速しています。また、AIエージェントの活用や開発ツールに関する話題も注目を集めており、実務での導入とコンテンツ権利をめぐる動向が活発化しています。
 
-- [News][🟢一次] OpenAIとAnthropic、暗号技術の弱点について共同声明を発表 — https://openai.com/index/joint-statement-recent-advances-cryptography
-- [News][🟢一次] Apple、画像とテキストを統合学習する新モデル「CoRe」発表 — https://machinelearning.apple.com/research/core-contextual-representations
-- [News][🟡二次] TSMC、アリゾナ工場に100億ドル規模を追加投資 — https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips
-- [News][🟡二次] OpenAIの年間換算売上高が約500億ドルに到達と報道 — https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b
-- [News][🟡二次] カリフォルニア州、2027年から人間エージェントの要求を義務化 — https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent
-- [News][🟡二次] YouTube、完全AI生成トラックを収益化対象外に — https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts
-- [News][🟡二次] 仏教の智慧をAIに実装する「観想的AI」の試み — https://wired.jp/article/contemplative-ai-super-alignment
-- [News][🟡二次] 『ブレードランナー 2099』、生成AIを使わず世界観を構築 — https://wired.jp/article/blade-runner-2099-behind-the-scenes
-- [News][🟡二次] 暗号技術の脆弱性を巡るパニックと「Vagueposting」の実態 — https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic
-- [News][🟡二次] Nvidia、SEC提出書類で自社経営陣のガバナンス姿勢を指摘 — https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues
+- [News][🟡二次] Apple、AIエージェント向けApp Storeを検討か — https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+- [News][🟡二次] YouTube、AI生成音楽の収益化を停止へ — https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
+- [News][🟡二次] 音楽配信のTidal、2900万曲のAI楽曲を削除へ — https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop
+- [News][🟡二次] AIアプリ開発支援のAnythingがサービス終了 — https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation
+- [News][🟡二次] Pangram CEO「AI検出ツールを過信すべきではない」 — https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible
+- [News][🟡二次] ブルックリンの芸術スペース、Palantir主催パーティーで批判殺到 — https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
+- [News][🟡二次] SNL、ジェンスン・フアン氏の公聴会をパロディ化 — https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing
+- [News][🟡二次] 米司法長官、NVIDIAの犯罪性を否定 — https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes
 
-全文: [`news/2026-12-06.md`](news/2026-12-06.md)
+全文: [`news/2026-12-07.md`](news/2026-12-07.md)
 <!--/LATEST-->
 
 ---
