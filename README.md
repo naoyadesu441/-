@@ -9,20 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-07**
+**最終更新: 2026-12-08**
 
-> 直近のAI界隈では、音楽ストリーミングプラットフォームによるAI生成音楽の排除や収益化停止の動きが加速しています。また、AIエージェントの活用や開発ツールに関する話題も注目を集めており、実務での導入とコンテンツ権利をめぐる動向が活発化しています。
+> Amazon Bedrockなどの主要クラウド基盤におけるAIエージェント関連の機能強化や運用ツールの発表が相次いでいます。特に、複数サービスにまたがるエージェントの認証統合やメモリ共有、コスト削減に関する実用的なアップデートが目立ちます。
 
-- [News][🟡二次] Apple、AIエージェント向けApp Storeを検討か — https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
-- [News][🟡二次] YouTube、AI生成音楽の収益化を停止へ — https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
-- [News][🟡二次] 音楽配信のTidal、2900万曲のAI楽曲を削除へ — https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop
-- [News][🟡二次] AIアプリ開発支援のAnythingがサービス終了 — https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation
-- [News][🟡二次] Pangram CEO「AI検出ツールを過信すべきではない」 — https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible
-- [News][🟡二次] ブルックリンの芸術スペース、Palantir主催パーティーで批判殺到 — https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
-- [News][🟡二次] SNL、ジェンスン・フアン氏の公聴会をパロディ化 — https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing
-- [News][🟡二次] 米司法長官、NVIDIAの犯罪性を否定 — https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes
+- [News][🟢一次] AIエージェントのマルチサービス認証を統合するAgentCore Gateway発表 — https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway
+- [News][🟢一次] マルチティアキャッシュでドキュメント検索のコストと速度を改善 — https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache
+- [News][🟢一次] Amazon Bedrockでクロスエージェント間のセマンティックメモリ共有を実現 — https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore
+- [News][🟢一次] Amazon Bedrock AgentCoreでコンテンツ安全性を強制するポリシー機能 — https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore
+- [News][🟢一次] Amazon SageMaker AIでのオープンウェイトLLM向けプロンプトキャッシュ活用法 — https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai
+- [News][🟢一次] プロンプトエンジニアリングによる画像要約のコスト削減ベストプラクティス — https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies
+- [News][🟢一次] テルリア社が実践するAmazon Bedrock AgentCoreを活用したAIエージェント運用 — https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore
+- [News][🟢一次] データ基盤構築を数日から数時間へ短縮するAmazon Bedrock AgentCore活用事例 — https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore
+- [News][🟢一次] NasuniとAmazon Bedrock AgentCoreによる企業ファイルデータのガバナンス管理 — https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore
+- [News][🟢一次] オーストラリア・コモンウェルス銀行が構築したエージェント型データ系列管理 — https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage
 
-全文: [`news/2026-12-07.md`](news/2026-12-07.md)
+全文: [`news/2026-12-08.md`](news/2026-12-08.md)
 <!--/LATEST-->
 
 ---
