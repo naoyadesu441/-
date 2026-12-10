@@ -9,22 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-09**
+**最終更新: 2026-12-10**
 
-> Google has announced Nano Banana 3 to provide precise image creation and editing controls directly within Google Search. Meanwhile, OpenAI and Perplexity continue expanding enterprise deployment and agentic platforms using advanced models and Codex, boosting productivity for users.
+> 本日のAI界隈では、大手企業によるAIエージェントの商用化や安全性強化の発表が相次いでいます。特にAmazon Bedrockによる安全なエージェント決済機能や、OpenAIによるセーフティ対策の強化など、実務やビジネスに直結するアップデートが注目されています。
 
-- [News][🟢一次] Google検索に新画像モデル「Nano Banana 3」登場 — https://blog.google/products-and-platforms/products/search/nano-banana-3-search
-- [News][🟢一次] Perplexity ComputerがNVIDIAアクセラレーテッドで稼働 — https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity
-- [News][🟢一次] GoogleアナリティクスにGemini活用のアドバイザー機能 — https://blog.google/products/marketingplatform/analytics/end-of-year-analytics
-- [News][🟢一次] Amazon Transcribeが数秒で文字起こしできるAPIを提供 — https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api
-- [News][🟢一次] PerplexityがGPT-6 AstraやSolを活用して検索を構築 — https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
-- [News][🟢一次] KiroとClaude Codeを活用したAI駆動型開発の実践 — https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development
-- [News][🟢一次] Amazon Bedrock AgentCoreでポリシー管理されたAIエージェント構築 — https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime
-- [News][🟢一次] OpenAIがCodexを活用した脆弱性対応の仕組みを解説 — https://openai.com/index/vulnerability-response-with-ai
-- [News][🟢一次] MillenniumがOpenAIモデルと専門知識の活用を拡大 — https://openai.com/index/millennium-expands-openai-access
-- [News][🟢一次] Google Research、WMOと協力した洪水予測パイロットを公開 — https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo
+- [News][🟢一次] Amazon Bedrock、安全なエージェント決済機能を提供 — https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments
+- [News][🟢一次] AgentCore paymentsがエージェントコマースをサポート — https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay
+- [News][🟢一次] Google、対応コーディングエージェントでAI Ultraプランを公開 — https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents
+- [News][🟢一次] OpenAI、暴力を防ぐための安全対策をMoonshotと強化 — https://openai.com/index/violence-interventions-in-chatgpt
+- [News][🟢一次] マツダとOpenAI、Astraを用いた自動車デザインを模索 — https://openai.com/index/mazda-openai-automotive-design-astra
+- [News][🟢一次] OpenAI、ChatGPTの消費電力と水使用量を調査・公開 — https://openai.com/index/how-much-water-and-electricity-does-ai-use
+- [News][🟢一次] Google、政策立案者向けAI研究アシスタントを共同設計 — https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research
+- [News][🟢一次] 小型言語モデルで24時間に構築できるものをハーフフェースで公開 — https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
+- [News][🟢一次] 自律的に動作して報告するエージェントフレームワーク「CUGA」 — https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
+- [News][🟢一次] QVAC TranscribePsy2：高精度な多言語音声認識モデル — https://huggingface.co/blog/qvac/transcribepsy2
 
-全文: [`news/2026-12-09.md`](news/2026-12-09.md)
+全文: [`news/2026-12-10.md`](news/2026-12-10.md)
 <!--/LATEST-->
 
 ---
