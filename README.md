@@ -9,22 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-10**
+**最終更新: 2026-12-11**
 
-> 本日のAI界隈では、大手企業によるAIエージェントの商用化や安全性強化の発表が相次いでいます。特にAmazon Bedrockによる安全なエージェント決済機能や、OpenAIによるセーフティ対策の強化など、実務やビジネスに直結するアップデートが注目されています。
+> 本日はAWS BedrockのAgentCore機能やGoogleの SynthID Detectorアップデートなど、実践的なAIエージェント構築や開発を加速させる公式発表が多数公開されています。特にエージェントの長期記憶やエラー追跡機能の実装が進んでおり、ビジネスでのAI活用がさらに現実的になっています。
 
-- [News][🟢一次] Amazon Bedrock、安全なエージェント決済機能を提供 — https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments
-- [News][🟢一次] AgentCore paymentsがエージェントコマースをサポート — https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay
-- [News][🟢一次] Google、対応コーディングエージェントでAI Ultraプランを公開 — https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents
-- [News][🟢一次] OpenAI、暴力を防ぐための安全対策をMoonshotと強化 — https://openai.com/index/violence-interventions-in-chatgpt
-- [News][🟢一次] マツダとOpenAI、Astraを用いた自動車デザインを模索 — https://openai.com/index/mazda-openai-automotive-design-astra
-- [News][🟢一次] OpenAI、ChatGPTの消費電力と水使用量を調査・公開 — https://openai.com/index/how-much-water-and-electricity-does-ai-use
-- [News][🟢一次] Google、政策立案者向けAI研究アシスタントを共同設計 — https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research
-- [News][🟢一次] 小型言語モデルで24時間に構築できるものをハーフフェースで公開 — https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
-- [News][🟢一次] 自律的に動作して報告するエージェントフレームワーク「CUGA」 — https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
-- [News][🟢一次] QVAC TranscribePsy2：高精度な多言語音声認識モデル — https://huggingface.co/blog/qvac/transcribepsy2
+- [News][🟢一次] Jamf、Amazon Bedrockで高度なAIアシスタントを構築 — https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore
+- [News][🟢一次] DataboxのAIアナリスト、Bedrockで「長期記憶」を獲得 — https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory
+- [News][🟢一次] Amazon Bedrock、AIエージェントの失敗を追跡する新機能 — https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore
+- [News][🟢一次] Google、SynthID DetectorのアップデートとVerify AI APIを公開 — https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector
+- [News][🟢一次] Google Playground、対応地域と言語を大幅拡大 — https://blog.google/innovation-and-ai/technology/ai/playground-expansion
+- [News][🟢一次] GUESS、Amazon Bedrockで買い物アシスタントを構築 — https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock
+- [News][🟢一次] Google Search Live、音声会話にビジュアル応答を追加 — https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live
+- [News][🟢一次] HylandとAWS、AIエージェントのガバナンス機能を開発 — https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore
+- [News][🟢一次] OpenAI、サンフランシスコの住宅基金に最大1億ドルを融資 — https://openai.com/index/investing-in-san-francisco-housing
+- [News][🟢一次] OpenAI、人権擁護活動家向けのアカウント保護リソースを公開 — https://openai.com/index/honoring-human-rights-defenders
 
-全文: [`news/2026-12-10.md`](news/2026-12-10.md)
+全文: [`news/2026-12-11.md`](news/2026-12-11.md)
 <!--/LATEST-->
 
 ---
