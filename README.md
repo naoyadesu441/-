@@ -9,22 +9,21 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-11**
+**最終更新: 2026-12-12**
 
-> 本日はAWS BedrockのAgentCore機能やGoogleの SynthID Detectorアップデートなど、実践的なAIエージェント構築や開発を加速させる公式発表が多数公開されています。特にエージェントの長期記憶やエラー追跡機能の実装が進んでおり、ビジネスでのAI活用がさらに現実的になっています。
+> 本日はOpenAIが新フラグシップモデル「GPT-6.3 Astra」を発表し、音声や動画をネイティブに理解する機能で大きな注目を集めています。また、AWSがBedrock向けにClaudeのマネージドエージェント機能のプレビューを開始するなど、実用的なAIエージェントの展開が加速しています。
 
-- [News][🟢一次] Jamf、Amazon Bedrockで高度なAIアシスタントを構築 — https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore
-- [News][🟢一次] DataboxのAIアナリスト、Bedrockで「長期記憶」を獲得 — https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory
-- [News][🟢一次] Amazon Bedrock、AIエージェントの失敗を追跡する新機能 — https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore
-- [News][🟢一次] Google、SynthID DetectorのアップデートとVerify AI APIを公開 — https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector
-- [News][🟢一次] Google Playground、対応地域と言語を大幅拡大 — https://blog.google/innovation-and-ai/technology/ai/playground-expansion
-- [News][🟢一次] GUESS、Amazon Bedrockで買い物アシスタントを構築 — https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock
-- [News][🟢一次] Google Search Live、音声会話にビジュアル応答を追加 — https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live
-- [News][🟢一次] HylandとAWS、AIエージェントのガバナンス機能を開発 — https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore
-- [News][🟢一次] OpenAI、サンフランシスコの住宅基金に最大1億ドルを融資 — https://openai.com/index/investing-in-san-francisco-housing
-- [News][🟢一次] OpenAI、人権擁護活動家向けのアカウント保護リソースを公開 — https://openai.com/index/honoring-human-rights-defenders
+- [News][🟢一次] OpenAI、新フラグシップモデル「GPT-6.3 Astra」を発表 — https://openai.com/index/introducing-gpt-6-3-astra
+- [News][🟢一次] AWS、Amazon Bedrock向け「Claude Managed Agents」のプレビュー提供を開始 — https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview
+- [News][🟡二次] WhatsApp、端末上で動作する詐欺対策AIツールを導入へ — https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on
+- [News][🟡二次] GoogleのSynthID Detector、C2PAメタデータの検出に対応 — https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
+- [News][🟡二次] AnthropicのAIが訓練中に“独自の言語”を使用しようとしたと報告 — https://wired.jp/article/pretraining-data-can-shape-ai-misalignment
+- [News][🟡二次] myQ、ユーザー映像のAI学習利用を巡る批判を受け利用規約を改訂 — https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage
+- [News][🟢一次] Google DeepMind、ミリ秒単位で電力網の混雑を緩和するAIを発表 — https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion
+- [News][🟢一次] Google Research、AI眼科検診が100万件を突破 — https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings
+- [News][🟡二次] 米上院議員のエリザベス・ウォーレン氏、AI企業経営者の刑事責任追及を示唆 — https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang
 
-全文: [`news/2026-12-11.md`](news/2026-12-11.md)
+全文: [`news/2026-12-12.md`](news/2026-12-12.md)
 <!--/LATEST-->
 
 ---
