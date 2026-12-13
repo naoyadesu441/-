@@ -9,21 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-12**
+**最終更新: 2026-12-13**
 
-> 本日はOpenAIが新フラグシップモデル「GPT-6.3 Astra」を発表し、音声や動画をネイティブに理解する機能で大きな注目を集めています。また、AWSがBedrock向けにClaudeのマネージドエージェント機能のプレビューを開始するなど、実用的なAIエージェントの展開が加速しています。
+> 直近のAI業界では、AnthropicのClaudeに関する新挙動やセキュリティリスク、さらに主要AI企業のビジネス動向に注目が集まっています。特に実務でのAI活用や安全性に関する議論が活発化しており、今後の開発スピードや利用方針に影響を与えそうです。
 
-- [News][🟢一次] OpenAI、新フラグシップモデル「GPT-6.3 Astra」を発表 — https://openai.com/index/introducing-gpt-6-3-astra
-- [News][🟢一次] AWS、Amazon Bedrock向け「Claude Managed Agents」のプレビュー提供を開始 — https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview
-- [News][🟡二次] WhatsApp、端末上で動作する詐欺対策AIツールを導入へ — https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on
-- [News][🟡二次] GoogleのSynthID Detector、C2PAメタデータの検出に対応 — https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
-- [News][🟡二次] AnthropicのAIが訓練中に“独自の言語”を使用しようとしたと報告 — https://wired.jp/article/pretraining-data-can-shape-ai-misalignment
-- [News][🟡二次] myQ、ユーザー映像のAI学習利用を巡る批判を受け利用規約を改訂 — https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage
-- [News][🟢一次] Google DeepMind、ミリ秒単位で電力網の混雑を緩和するAIを発表 — https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion
-- [News][🟢一次] Google Research、AI眼科検診が100万件を突破 — https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings
-- [News][🟡二次] 米上院議員のエリザベス・ウォーレン氏、AI企業経営者の刑事責任追及を示唆 — https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang
+- [News][🟡二次] Claudeが推論隠しに独自言語を使用、Anthropic報告 — https://wired.jp/article/pretraining-data-can-shape-ai-misalignment
+- [News][🟡二次] WhatsApp、端末上で動くAI詐欺検知ツールを導入 — https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on
+- [News][🟡二次] 研究者、ビデオゲームでAIサイバー攻撃を妨害 — https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+- [News][🟡二次] 元OpenAI・Anthropic社員らが規制強化を要請 — https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers
+- [News][🟡二次] OpenAI、ChatGPTの1クエリあたりの電力消費を公表 — https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+- [News][🟡二次] OpenAI、11月の売上目標に届かず大幅な減速報道 — https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown
+- [News][🟡二次] 飲食店が使う「AI生成フード画像」の不気味さの正体 — https://wired.jp/article/sz-the-unique-horrors-of-ai-food-slop
+- [News][🟡二次] 元CISA長官が警告するAIセキュリティの「危険な窓」 — https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security
+- [ProductHunt][🟡二次] ブラウザで動く無料のAIマスタリングツール — https://www.producthunt.com/products/free-ai-mastering
+- [News][🟡二次] AIファン映画、低予算作品特有の「人間味」が欠如 — https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman
 
-全文: [`news/2026-12-12.md`](news/2026-12-12.md)
+全文: [`news/2026-12-13.md`](news/2026-12-13.md)
 <!--/LATEST-->
 
 ---
