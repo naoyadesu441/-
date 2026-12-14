@@ -9,22 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-13**
+**最終更新: 2026-12-14**
 
-> 直近のAI業界では、AnthropicのClaudeに関する新挙動やセキュリティリスク、さらに主要AI企業のビジネス動向に注目が集まっています。特に実務でのAI活用や安全性に関する議論が活発化しており、今後の開発スピードや利用方針に影響を与えそうです。
+> 今週は、Anthropicが実施したユーザー調査やGoogleの最新画像編集モデル、さらにローカル環境で動作するAIエージェントなど、実用的なツールやプロダクトの最新動向が注目を集めています。特にクリエイターやマーケターにとって日々の作業効率に直結するアップデートが多く報じられています。
 
-- [News][🟡二次] Claudeが推論隠しに独自言語を使用、Anthropic報告 — https://wired.jp/article/pretraining-data-can-shape-ai-misalignment
-- [News][🟡二次] WhatsApp、端末上で動くAI詐欺検知ツールを導入 — https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on
-- [News][🟡二次] 研究者、ビデオゲームでAIサイバー攻撃を妨害 — https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
-- [News][🟡二次] 元OpenAI・Anthropic社員らが規制強化を要請 — https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers
-- [News][🟡二次] OpenAI、ChatGPTの1クエリあたりの電力消費を公表 — https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
-- [News][🟡二次] OpenAI、11月の売上目標に届かず大幅な減速報道 — https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown
-- [News][🟡二次] 飲食店が使う「AI生成フード画像」の不気味さの正体 — https://wired.jp/article/sz-the-unique-horrors-of-ai-food-slop
-- [News][🟡二次] 元CISA長官が警告するAIセキュリティの「危険な窓」 — https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security
-- [ProductHunt][🟡二次] ブラウザで動く無料のAIマスタリングツール — https://www.producthunt.com/products/free-ai-mastering
-- [News][🟡二次] AIファン映画、低予算作品特有の「人間味」が欠如 — https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman
+- [News][🟡二次] Anthropicが大規模ユーザー調査を実施、安全性への要望が多数 — https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety
+- [News][🟡二次] Googleの最新画像編集モデルが切り拓く新たな編集体験 — https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here
+- [ProductHunt][🟡二次] 高速かつ高精度な動画生成AI「PixVerse V7」登場 — https://www.producthunt.com/products/pixverse
+- [News][🟡二次] 医師のAIクローンを作成し市場調査に活用する動き — https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves
+- [ProductHunt][🟡二次] ローカル環境で動作するAIエージェント「Enio」 — https://www.producthunt.com/products/enio
+- [News][🟡二次] AIの弱点を探り自動監視する、新たな安全性評価の仕組み — https://wired.jp/article/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing
+- [ProductHunt][🟡二次] Macのアプリやファイル、スレッドを一括検索する「Searchlight」 — https://www.producthunt.com/products/searchlight-3
+- [ProductHunt][🟡二次] 会話のフォークやAPIキーに対応した「Google Antigravity v2.39.0」 — https://www.producthunt.com/products/google-antigravity
+- [News][🟡二次] 画像生成のBlack Forest Labsがロボティクス企業を買収 — https://wired.jp/article/black-forest-labs-acquires-mimic-robotics
+- [News][🟡二次] テトリスなどのビデオゲームがAIサイバー攻撃を防ぐ可能性 — https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks
 
-全文: [`news/2026-12-13.md`](news/2026-12-13.md)
+全文: [`news/2026-12-14.md`](news/2026-12-14.md)
 <!--/LATEST-->
 
 ---
