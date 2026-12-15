@@ -9,22 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-14**
+**最終更新: 2026-12-16**
 
-> 今週は、Anthropicが実施したユーザー調査やGoogleの最新画像編集モデル、さらにローカル環境で動作するAIエージェントなど、実用的なツールやプロダクトの最新動向が注目を集めています。特にクリエイターやマーケターにとって日々の作業効率に直結するアップデートが多く報じられています。
+> 本日はChatGPTがMacをリアルタイムで操作する新機能「Skydive」の発表や、企業のAI活用実態に関するGoogle・OpenAIの調査データなど、実務に直結する重要ニュースが多数公開されています。特にAIエージェントの業務浸透や、すぐに使えるデスクトップ連携機能に注目が集まっています。
 
-- [News][🟡二次] Anthropicが大規模ユーザー調査を実施、安全性への要望が多数 — https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety
-- [News][🟡二次] Googleの最新画像編集モデルが切り拓く新たな編集体験 — https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here
-- [ProductHunt][🟡二次] 高速かつ高精度な動画生成AI「PixVerse V7」登場 — https://www.producthunt.com/products/pixverse
-- [News][🟡二次] 医師のAIクローンを作成し市場調査に活用する動き — https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves
-- [ProductHunt][🟡二次] ローカル環境で動作するAIエージェント「Enio」 — https://www.producthunt.com/products/enio
-- [News][🟡二次] AIの弱点を探り自動監視する、新たな安全性評価の仕組み — https://wired.jp/article/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing
-- [ProductHunt][🟡二次] Macのアプリやファイル、スレッドを一括検索する「Searchlight」 — https://www.producthunt.com/products/searchlight-3
-- [ProductHunt][🟡二次] 会話のフォークやAPIキーに対応した「Google Antigravity v2.39.0」 — https://www.producthunt.com/products/google-antigravity
-- [News][🟡二次] 画像生成のBlack Forest Labsがロボティクス企業を買収 — https://wired.jp/article/black-forest-labs-acquires-mimic-robotics
-- [News][🟡二次] テトリスなどのビデオゲームがAIサイバー攻撃を防ぐ可能性 — https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks
+- [News][🟢一次] ChatGPTがMacを操作する「Skydive」発表 — https://openai.com/index/meet-skydive
+- [News][🟢一次] 2026年で企業AI利用が倍増、エージェントが加速 — https://openai.com/index/enterprise-ai-in-2027
+- [News][🟢一次] Google、6000万件のAI利用データから得た知見を公開 — https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026
+- [News][🟢一次] Amazon Bedrock等の re:Invent 2026 新機能まとめ — https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands
+- [News][🟢一次] 超軽量12〜22MBのオープンソース音声合成モデル — https://huggingface.co/blog/phonon-small
+- [News][🟢一次] 8GBのJetsonで動くシミュレーション学習ロボットアーム — https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
+- [News][🟢一次] 科学研究におけるAIの実際の利用実態データをGoogleが公開 — https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026
+- [News][🟢一次] OpenAI、NORADと協力した「サンタ追跡」ホリデー企画を公開 — https://openai.com/index/norad-tracks-santa-2026
+- [News][🟢一次] 堅牢でドメイン適応性に優れた表データ基礎モデル — https://huggingface.co/blog/ibm-research/rad-tfm
+- [News][🟢一次] AIの拒否行動を解除する小規模モデルの編集手法 — https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists
 
-全文: [`news/2026-12-14.md`](news/2026-12-14.md)
+全文: [`news/2026-12-16.md`](news/2026-12-16.md)
 <!--/LATEST-->
 
 ---
