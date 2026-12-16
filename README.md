@@ -11,18 +11,18 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 <!--LATEST-->
 **最終更新: 2026-12-16**
 
-> 本日はChatGPTがMacをリアルタイムで操作する新機能「Skydive」の発表や、企業のAI活用実態に関するGoogle・OpenAIの調査データなど、実務に直結する重要ニュースが多数公開されています。特にAIエージェントの業務浸透や、すぐに使えるデスクトップ連携機能に注目が集まっています。
+> 本日のAI界隈では、大手企業によるエージェント機能の強化や音楽生成モデルの進化など、実務やコンテンツ制作に直結するアップデートが発表されました。特にAWSやOpenAIなどのインフラ・開発ツール関連の進展が、業務効率化や自動化を加速させています。
 
-- [News][🟢一次] ChatGPTがMacを操作する「Skydive」発表 — https://openai.com/index/meet-skydive
-- [News][🟢一次] 2026年で企業AI利用が倍増、エージェントが加速 — https://openai.com/index/enterprise-ai-in-2027
-- [News][🟢一次] Google、6000万件のAI利用データから得た知見を公開 — https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026
-- [News][🟢一次] Amazon Bedrock等の re:Invent 2026 新機能まとめ — https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands
-- [News][🟢一次] 超軽量12〜22MBのオープンソース音声合成モデル — https://huggingface.co/blog/phonon-small
-- [News][🟢一次] 8GBのJetsonで動くシミュレーション学習ロボットアーム — https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
-- [News][🟢一次] 科学研究におけるAIの実際の利用実態データをGoogleが公開 — https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026
-- [News][🟢一次] OpenAI、NORADと協力した「サンタ追跡」ホリデー企画を公開 — https://openai.com/index/norad-tracks-santa-2026
-- [News][🟢一次] 堅牢でドメイン適応性に優れた表データ基礎モデル — https://huggingface.co/blog/ibm-research/rad-tfm
-- [News][🟢一次] AIの拒否行動を解除する小規模モデルの編集手法 — https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists
+- [News][🟢一次] Google Flow、より強力なクリエイティブエージェントを発表 — https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview
+- [News][🟢一次] Google DeepMind、音楽生成モデル「Lyria 4」を発表 — https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production
+- [News][🟢一次] AWS、Bedrockを活用したエージェント型AIのスケール化手法を公開 — https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock
+- [News][🟢一次] 企業におけるAI利用が倍増、エージェント型活用へ移行 — https://openai.com/index/enterprise-ai-in-2027
+- [News][🟢一次] OpenAI、コードレビューを自動化する仕組みを解説 — https://openai.com/business/customer-stories/meesho-code-review-codex
+- [News][🟢一次] AWS Quick、Q&Aからチャットエージェントへの移行ノウハウを公開 — https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick
+- [News][🟢一次] Amazon Bedrock、ガードレールに4つの新しいポリシー効果を追加 — https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring
+- [News][🟢一次] AWS、SageMaker AIにオンラインモデルモニタリング機能を追加 — https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer
+- [News][🟢一次] Amazon Finance、複数エージェントによる業務自動化の仕組みを公開 — https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore
+- [News][🟢一次] AWS、AIエージェントの開発から本番運用への移行プラクティスを共有 — https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production
 
 全文: [`news/2026-12-16.md`](news/2026-12-16.md)
 <!--/LATEST-->
