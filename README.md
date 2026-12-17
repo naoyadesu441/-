@@ -9,22 +9,19 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-16**
+**最終更新: 2026-12-17**
 
-> 本日のAI界隈では、大手企業によるエージェント機能の強化や音楽生成モデルの進化など、実務やコンテンツ制作に直結するアップデートが発表されました。特にAWSやOpenAIなどのインフラ・開発ツール関連の進展が、業務効率化や自動化を加速させています。
+> 本日のAI界隈では、大手企業による実用的なAIエージェント機能の拡張や、生成AIの機能を利用者が任意でオフにできる設定の追加など、実務や学校現場での運用を見据えた重要なアップデートが相次いで発表されています。特にGoogleやOpenAI、Adobeの動向は、日々の作業効率化やツールの選択に直接影響を与える内容です。
 
-- [News][🟢一次] Google Flow、より強力なクリエイティブエージェントを発表 — https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview
-- [News][🟢一次] Google DeepMind、音楽生成モデル「Lyria 4」を発表 — https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production
-- [News][🟢一次] AWS、Bedrockを活用したエージェント型AIのスケール化手法を公開 — https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock
-- [News][🟢一次] 企業におけるAI利用が倍増、エージェント型活用へ移行 — https://openai.com/index/enterprise-ai-in-2027
-- [News][🟢一次] OpenAI、コードレビューを自動化する仕組みを解説 — https://openai.com/business/customer-stories/meesho-code-review-codex
-- [News][🟢一次] AWS Quick、Q&Aからチャットエージェントへの移行ノウハウを公開 — https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick
-- [News][🟢一次] Amazon Bedrock、ガードレールに4つの新しいポリシー効果を追加 — https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring
-- [News][🟢一次] AWS、SageMaker AIにオンラインモデルモニタリング機能を追加 — https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer
-- [News][🟢一次] Amazon Finance、複数エージェントによる業務自動化の仕組みを公開 — https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore
-- [News][🟢一次] AWS、AIエージェントの開発から本番運用への移行プラクティスを共有 — https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production
+- [News][🟢一次] Mac版Gemini、PC自動操作が無料提供へ — https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
+- [News][🟢一次] ChatGPTの音声制御モード「Skydive」の衝撃 — https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on
+- [News][🟢一次] Adobe、生成AI機能を一括オフにする設定を追加 — https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai
+- [News][🟢一次] Google、学校でのAI検索を任意オフにできる仕組みへ — https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc
+- [News][🟢一次] Nvidia、初のオープンウェイト決定モデルを発表 — https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model
+- [News][🟢一次] AWSとBedrockを活用した自律型サイバー防御エージェント — https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock
+- [News][🟢一次] AWS、エージェント型カスタマーリサーチワークフローを発表 — https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs
 
-全文: [`news/2026-12-16.md`](news/2026-12-16.md)
+全文: [`news/2026-12-17.md`](news/2026-12-17.md)
 <!--/LATEST-->
 
 ---
