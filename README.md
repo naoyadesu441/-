@@ -9,19 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-17**
+**最終更新: 2026-12-18**
 
-> 本日のAI界隈では、大手企業による実用的なAIエージェント機能の拡張や、生成AIの機能を利用者が任意でオフにできる設定の追加など、実務や学校現場での運用を見据えた重要なアップデートが相次いで発表されています。特にGoogleやOpenAI、Adobeの動向は、日々の作業効率化やツールの選択に直接影響を与える内容です。
+> 本日は主要なAI企業から実務で即座に活用できるツールやエージェント機能のアップデートが多数発表されました。特に音声によるリアルタイム対話や、デスクトップアプリからのタスク自動化機能の拡充が目立っており、日々の業務効率化やコンテンツ制作の現場に大きなインパクトを与えそうです。
 
-- [News][🟢一次] Mac版Gemini、PC自動操作が無料提供へ — https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
-- [News][🟢一次] ChatGPTの音声制御モード「Skydive」の衝撃 — https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on
-- [News][🟢一次] Adobe、生成AI機能を一括オフにする設定を追加 — https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai
-- [News][🟢一次] Google、学校でのAI検索を任意オフにできる仕組みへ — https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc
-- [News][🟢一次] Nvidia、初のオープンウェイト決定モデルを発表 — https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model
-- [News][🟢一次] AWSとBedrockを活用した自律型サイバー防御エージェント — https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock
-- [News][🟢一次] AWS、エージェント型カスタマーリサーチワークフローを発表 — https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs
+- [News][🟡二次] Claude、音声によるタスク実行やメール作成に対応 — https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice
+- [News][🟡二次] Claudeデスクトップ版、他アプリへの直接音声入力を実装 — https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation
+- [News][🟡二次] Lovable、ネイティブiOS/Androidアプリの開発に対応 — https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps
+- [News][🟢一次] Google DeepMind、Gemini Live機能の性能を強化 — https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1
+- [News][🟢一次] Amazon SageMaker AI、最適化を自動化するエージェント機能を提供 — https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer
+- [News][🟢一次] AWS Quick、Listen Labs連携によるリサーチ自動化ワークフロー — https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs
+- [News][🟢一次] AWS Quick、対話を通じたマルチシート分析ダッシュボード構築に対応 — https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick
+- [News][🟢一次] PerfectTed、OpenAIの技術活用でグローバル展開を加速 — https://openai.com/business/customer-stories/perfectted
+- [News][🟢一次] Claude CodeとBedrock活用でMLOpsのオンボーディング期間を大幅短縮 — https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2
+- [News][🟡二次] Mistral、オープンウェイトの新型軽量モデル2種を発表 — https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models
 
-全文: [`news/2026-12-17.md`](news/2026-12-17.md)
+全文: [`news/2026-12-18.md`](news/2026-12-18.md)
 <!--/LATEST-->
 
 ---
