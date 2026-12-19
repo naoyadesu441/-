@@ -9,22 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-18**
+**最終更新: 2026-12-19**
 
-> 本日は主要なAI企業から実務で即座に活用できるツールやエージェント機能のアップデートが多数発表されました。特に音声によるリアルタイム対話や、デスクトップアプリからのタスク自動化機能の拡充が目立っており、日々の業務効率化やコンテンツ制作の現場に大きなインパクトを与えそうです。
+> 今週のAI界隈では、主要モデルのアップデートや実用的な新機能が相次いで発表されています。特にChatGPTのリアルタイム全二重ビデオ機能や、コストを抑えた新モデルの登場は、日々の業務効率化やコンテンツ制作に直結する重要なトピックです。
 
-- [News][🟡二次] Claude、音声によるタスク実行やメール作成に対応 — https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice
-- [News][🟡二次] Claudeデスクトップ版、他アプリへの直接音声入力を実装 — https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation
-- [News][🟡二次] Lovable、ネイティブiOS/Androidアプリの開発に対応 — https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps
-- [News][🟢一次] Google DeepMind、Gemini Live機能の性能を強化 — https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1
-- [News][🟢一次] Amazon SageMaker AI、最適化を自動化するエージェント機能を提供 — https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer
-- [News][🟢一次] AWS Quick、Listen Labs連携によるリサーチ自動化ワークフロー — https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs
-- [News][🟢一次] AWS Quick、対話を通じたマルチシート分析ダッシュボード構築に対応 — https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick
-- [News][🟢一次] PerfectTed、OpenAIの技術活用でグローバル展開を加速 — https://openai.com/business/customer-stories/perfectted
-- [News][🟢一次] Claude CodeとBedrock活用でMLOpsのオンボーディング期間を大幅短縮 — https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2
-- [News][🟡二次] Mistral、オープンウェイトの新型軽量モデル2種を発表 — https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models
+- [News][🟢一次] ChatGPT、リアルタイムの全二重ビデオ対話に対応 — https://openai.com/index/introducing-gpt-live-1-2
+- [News][🟡二次] ChatGPTの音声制御機能がWindows版デスクトップアプリにも登場 — https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+- [News][🟢一次] ChatGPTにマーケティング専用の新規プラグインが登場 — https://openai.com/index/market-beyond-your-means
+- [News][🟢一次] Amazon BedrockでZ.aiの最新フラグシップモデル「GLM 5.4」が利用可能に — https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock
+- [News][🟢一次] ChatGPTに新レンダラー採用の「Intelligent UI」が登場 — https://openai.com/index/how-we-built-intelligent-ui
+- [News][🟢一次] Amazon SageMaker AI、推論時の数値パフォーマンス目標設定に対応 — https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations
+- [News][🟢一次] Amazon Bedrock AgentCoreでAIエージェントのコスト可視化が可能に — https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore
+- [News][🟢一次] Geminiを活用した数学的証明の自動発見に関する研究成果 — https://research.google/blog/mathematical-proof-discovery-with-gemini
+- [News][🟢一次] Etchedチップを活用したOpenAIモデルの推論高速化 — https://openai.com/index/faster-inference-with-etched
+- [News][🟢一次] AI研究における人間の監督体制を測定する手法をOpenAIが発表 — https://openai.com/index/human-oversight-of-ai-research
 
-全文: [`news/2026-12-18.md`](news/2026-12-18.md)
+全文: [`news/2026-12-19.md`](news/2026-12-19.md)
 <!--/LATEST-->
 
 ---
