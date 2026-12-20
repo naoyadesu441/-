@@ -9,22 +9,21 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-19**
+**最終更新: 2026-12-20**
 
-> 今週のAI界隈では、主要モデルのアップデートや実用的な新機能が相次いで発表されています。特にChatGPTのリアルタイム全二重ビデオ機能や、コストを抑えた新モデルの登場は、日々の業務効率化やコンテンツ制作に直結する重要なトピックです。
+> 本日のAI界隈では、主要ツールにおける新機能の追加やデスクトップ対応が加速しています。特にChatGPTのWindows向け音声制御機能の拡張や、AI開発の安全性・規制に関する議論が活発に行われています。
 
-- [News][🟢一次] ChatGPT、リアルタイムの全二重ビデオ対話に対応 — https://openai.com/index/introducing-gpt-live-1-2
-- [News][🟡二次] ChatGPTの音声制御機能がWindows版デスクトップアプリにも登場 — https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
-- [News][🟢一次] ChatGPTにマーケティング専用の新規プラグインが登場 — https://openai.com/index/market-beyond-your-means
-- [News][🟢一次] Amazon BedrockでZ.aiの最新フラグシップモデル「GLM 5.4」が利用可能に — https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock
-- [News][🟢一次] ChatGPTに新レンダラー採用の「Intelligent UI」が登場 — https://openai.com/index/how-we-built-intelligent-ui
-- [News][🟢一次] Amazon SageMaker AI、推論時の数値パフォーマンス目標設定に対応 — https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations
-- [News][🟢一次] Amazon Bedrock AgentCoreでAIエージェントのコスト可視化が可能に — https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore
-- [News][🟢一次] Geminiを活用した数学的証明の自動発見に関する研究成果 — https://research.google/blog/mathematical-proof-discovery-with-gemini
-- [News][🟢一次] Etchedチップを活用したOpenAIモデルの推論高速化 — https://openai.com/index/faster-inference-with-etched
-- [News][🟢一次] AI研究における人間の監督体制を測定する手法をOpenAIが発表 — https://openai.com/index/human-oversight-of-ai-research
+- [News][🟡二次] Google検索からAI概要を削除する拡張機能が登場 — https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension
+- [News][🟡二次] Anthropicの安全性重視とウォール街の加速圧力 — https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration
+- [News][🟡二次] FTCとDOJ、テック大手の逆買収に独占禁止法審査へ — https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
+- [News][🟡二次] Geminiとの対話巡り母親がGoogleを提訴 — https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away
+- [News][🟢一次] 欧州の検索データ共有義務がもたらすプライバシーの懸念 — https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk
+- [News][🟡二次] FAAのAIシステム導入で航空管制官から不満の声 — https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated
+- [News][🟡二次] Anthropicの安全性重視の制限は競合潰しか — https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors
+- [News][🟡二次] 「GTA VI」の大ヒットに見る人間のクリエイティビティ — https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
+- [News][🟡二次] 国境管理データの露出問題と各国の調査 — https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout
 
-全文: [`news/2026-12-19.md`](news/2026-12-19.md)
+全文: [`news/2026-12-20.md`](news/2026-12-20.md)
 <!--/LATEST-->
 
 ---
