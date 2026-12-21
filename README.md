@@ -9,21 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-20**
+**最終更新: 2026-12-21**
 
-> 本日のAI界隈では、主要ツールにおける新機能の追加やデスクトップ対応が加速しています。特にChatGPTのWindows向け音声制御機能の拡張や、AI開発の安全性・規制に関する議論が活発に行われています。
+> 直近のAI界隈では、主要メディアによる信頼性の高い報道を通じて、AIエージェントのスマホ自動操作機能や数学の難問解決といった実用性の高い画期的なニュースが報じられています。特に日常の効率化やコンテンツ制作に直結するツール系の動向が注目を集めています。
 
-- [News][🟡二次] Google検索からAI概要を削除する拡張機能が登場 — https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension
-- [News][🟡二次] Anthropicの安全性重視とウォール街の加速圧力 — https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration
-- [News][🟡二次] FTCとDOJ、テック大手の逆買収に独占禁止法審査へ — https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
-- [News][🟡二次] Geminiとの対話巡り母親がGoogleを提訴 — https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away
-- [News][🟢一次] 欧州の検索データ共有義務がもたらすプライバシーの懸念 — https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk
-- [News][🟡二次] FAAのAIシステム導入で航空管制官から不満の声 — https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated
-- [News][🟡二次] Anthropicの安全性重視の制限は競合潰しか — https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors
-- [News][🟡二次] 「GTA VI」の大ヒットに見る人間のクリエイティビティ — https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
-- [News][🟡二次] 国境管理データの露出問題と各国の調査 — https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout
+- [News][🟡二次] OpenAIのデスクトップエージェントがスマホを爆速で自動操作 — https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up
+- [News][🟡二次] OpenAIが数学の難解な「ミレニアム懸賞問題」を解決と発表 — https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
+- [ProductHunt][🟡二次] 自分のPC上でAIを動かす個人アシスタント「Tarry」 — https://www.producthunt.com/products/tarry
+- [News][🟡二次] FAA内部告発者が指摘するAI導入の混乱と課題 — https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated
+- [News][🟡二次] Anthropicが安全性のためのAI研究制限について言明 — https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors
+- [News][🟡二次] 米上院がAI半導体輸出規制の新法案を可決 — https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls
+- [News][🟡二次] a16z幹部がAIで自宅を「ウエストワールド」化 — https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld
+- [News][🟡二次] 「サタデー・ナイト・ライブ」でAIのガードレール訴え — https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails
+- [News][🟡二次] 映画『DUNE/デューン』監督がAI利用に言及 — https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film
+- [News][🟡二次] インドでAIの追い風を受けた占星術アプリが急成長 — https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai
 
-全文: [`news/2026-12-20.md`](news/2026-12-20.md)
+全文: [`news/2026-12-21.md`](news/2026-12-21.md)
 <!--/LATEST-->
 
 ---
