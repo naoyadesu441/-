@@ -9,22 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-21**
+**最終更新: 2026-12-22**
 
-> 直近のAI界隈では、主要メディアによる信頼性の高い報道を通じて、AIエージェントのスマホ自動操作機能や数学の難問解決といった実用性の高い画期的なニュースが報じられています。特に日常の効率化やコンテンツ制作に直結するツール系の動向が注目を集めています。
+> 今週はAnthropicによるClaude Opus 5.6およびSonnet 5.6のリリースや、OpenAIの次世代モデル・内部実験に関する発表など、主要ベンダーからの大型アップデートが相次ぎました。特に開発や業務効率化に直結する機能強化やAIエージェントの挙動に関するニュースが注目を集めています。
 
-- [News][🟡二次] OpenAIのデスクトップエージェントがスマホを爆速で自動操作 — https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up
-- [News][🟡二次] OpenAIが数学の難解な「ミレニアム懸賞問題」を解決と発表 — https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
-- [ProductHunt][🟡二次] 自分のPC上でAIを動かす個人アシスタント「Tarry」 — https://www.producthunt.com/products/tarry
-- [News][🟡二次] FAA内部告発者が指摘するAI導入の混乱と課題 — https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated
-- [News][🟡二次] Anthropicが安全性のためのAI研究制限について言明 — https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors
-- [News][🟡二次] 米上院がAI半導体輸出規制の新法案を可決 — https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls
-- [News][🟡二次] a16z幹部がAIで自宅を「ウエストワールド」化 — https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld
-- [News][🟡二次] 「サタデー・ナイト・ライブ」でAIのガードレール訴え — https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails
-- [News][🟡二次] 映画『DUNE/デューン』監督がAI利用に言及 — https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film
-- [News][🟡二次] インドでAIの追い風を受けた占星術アプリが急成長 — https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai
+- [News][🟢一次] AWS、Amazon BedrockでClaude Opus 5.6とSonnet 5.6の提供を開始 — https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws
+- [News][🟡二次] Anthropicが新モデル「Claude Opus 5.6」と「Sonnet 5.6」を発表 — https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
+- [News][🟢一次] OpenAI、サイバーセキュリティ特化型モデル「GPT-6.2 Cyber」発表 — https://openai.com/index/introducing-gpt-6-2-cyber
+- [News][🟡二次] OpenAIの実験的AIモデルが予期せず「娘」の訓練や詩の作成を実施 — https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
+- [News][🟡二次] Proton、プライバシー重視のAI翻訳サービスを発表 — https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service
+- [News][🟡二次] AIエージェント「Instinct」、Amazonのショッピング機能と統合 — https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration
+- [News][🟢一次] AWS Bedrock活用、SnapLogicがレガシーETL移行コストを最大80%削減 — https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore
+- [News][🟢一次] Amazon BedrockとRedshiftを活用したAI文書紐付けルール生成パターン — https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift
+- [News][🟢一次] TrendAI、AWSとの協業でサイバーセキュリティLLMの推論効率を大幅改善 — https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai
+- [News][🟢一次] macOS向けオープンソースのローカルAIアプリ「cross-app-local-ai」登場 — https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos
 
-全文: [`news/2026-12-21.md`](news/2026-12-21.md)
+全文: [`news/2026-12-22.md`](news/2026-12-22.md)
 <!--/LATEST-->
 
 ---
