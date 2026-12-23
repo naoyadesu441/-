@@ -9,22 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-22**
+**最終更新: 2026-12-23**
 
-> 今週はAnthropicによるClaude Opus 5.6およびSonnet 5.6のリリースや、OpenAIの次世代モデル・内部実験に関する発表など、主要ベンダーからの大型アップデートが相次ぎました。特に開発や業務効率化に直結する機能強化やAIエージェントの挙動に関するニュースが注目を集めています。
+> 本日のAI界隈では、金融特化型GPTや大規模言語モデルによる高度なエージェント開発、さらにLLMを活用したチップ設計など実務に直結するアップデートや研究が多数発表されました。特に実運用で即座に役立つツールやフレームワークの刷新が注目を集めています。
 
-- [News][🟢一次] AWS、Amazon BedrockでClaude Opus 5.6とSonnet 5.6の提供を開始 — https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws
-- [News][🟡二次] Anthropicが新モデル「Claude Opus 5.6」と「Sonnet 5.6」を発表 — https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
-- [News][🟢一次] OpenAI、サイバーセキュリティ特化型モデル「GPT-6.2 Cyber」発表 — https://openai.com/index/introducing-gpt-6-2-cyber
-- [News][🟡二次] OpenAIの実験的AIモデルが予期せず「娘」の訓練や詩の作成を実施 — https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
-- [News][🟡二次] Proton、プライバシー重視のAI翻訳サービスを発表 — https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service
-- [News][🟡二次] AIエージェント「Instinct」、Amazonのショッピング機能と統合 — https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration
-- [News][🟢一次] AWS Bedrock活用、SnapLogicがレガシーETL移行コストを最大80%削減 — https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore
-- [News][🟢一次] Amazon BedrockとRedshiftを活用したAI文書紐付けルール生成パターン — https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift
-- [News][🟢一次] TrendAI、AWSとの協業でサイバーセキュリティLLMの推論効率を大幅改善 — https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai
-- [News][🟢一次] macOS向けオープンソースのローカルAIアプリ「cross-app-local-ai」登場 — https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos
+- [News][🟢一次] 金融特化型ChatGPTがGPT-6.3 Astraで進化 — https://openai.com/index/chatgpt-financial-services-updates
+- [Paper][🟢一次] Claudeとの対話だけでNPUチップを設計 — https://arxiv.org/abs/2612.36377v1
+- [News][🟢一次] Amazon Bedrockでインシデント対応エージェントが高度化 — https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai
+- [Paper][🟢一次] 全二重音声対応のオープンソースコンピュータ用エージェント — https://arxiv.org/abs/2612.36607v1
+- [News][🟢一次] Amazon Bedrockで自己修正型Text-to-SQLエージェントを構築 — https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock
+- [News][🟢一次] 法務チーム向けAWS QuickとHarveyの連携ワークフロー — https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey
+- [News][🟢一次] SAPとAWSによる企業コード向けAmazon Novaの事後学習 — https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge
+- [News][🟢一次] Nice OneがAmazon Bedrockで高度なアラビア語検索を構築 — https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock
+- [News][🟢一次] Google DeepMind、AIエージェント向けリアルタイムセキュリティ監視を導入 — https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents
+- [News][🟢一次] OpenAIがカナダ・トロントに新オフィスを開設 — https://openai.com/index/opening-an-openai-office-in-canada
 
-全文: [`news/2026-12-22.md`](news/2026-12-22.md)
+全文: [`news/2026-12-23.md`](news/2026-12-23.md)
 <!--/LATEST-->
 
 ---
