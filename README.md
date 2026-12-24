@@ -9,22 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-23**
+**最終更新: 2026-12-24**
 
-> 本日のAI界隈では、金融特化型GPTや大規模言語モデルによる高度なエージェント開発、さらにLLMを活用したチップ設計など実務に直結するアップデートや研究が多数発表されました。特に実運用で即座に役立つツールやフレームワークの刷新が注目を集めています。
+> 本日はAWS Bedrockを中心としたAIエージェント向けのセキュリティ機能や最適化ツールに関する公式発表が相次ぎました。また、Anthropic社の新型モデルリリースに伴う挙動制限や、AIハッキングの急増に関するメディア報道など、実務に直結する重要トピックが多数確認されています。
 
-- [News][🟢一次] 金融特化型ChatGPTがGPT-6.3 Astraで進化 — https://openai.com/index/chatgpt-financial-services-updates
-- [Paper][🟢一次] Claudeとの対話だけでNPUチップを設計 — https://arxiv.org/abs/2612.36377v1
-- [News][🟢一次] Amazon Bedrockでインシデント対応エージェントが高度化 — https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai
-- [Paper][🟢一次] 全二重音声対応のオープンソースコンピュータ用エージェント — https://arxiv.org/abs/2612.36607v1
-- [News][🟢一次] Amazon Bedrockで自己修正型Text-to-SQLエージェントを構築 — https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock
-- [News][🟢一次] 法務チーム向けAWS QuickとHarveyの連携ワークフロー — https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey
-- [News][🟢一次] SAPとAWSによる企業コード向けAmazon Novaの事後学習 — https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge
-- [News][🟢一次] Nice OneがAmazon Bedrockで高度なアラビア語検索を構築 — https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock
-- [News][🟢一次] Google DeepMind、AIエージェント向けリアルタイムセキュリティ監視を導入 — https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents
-- [News][🟢一次] OpenAIがカナダ・トロントに新オフィスを開設 — https://openai.com/index/opening-an-openai-office-in-canada
+- [News][🟢一次] Amazon Bedrock、AIエージェント向け外部ガードレールに対応 — https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore
+- [News][🟢一次] OpenAI、クリエイター向けの完全編集可能なアニメーション生成をプレビュー — https://openai.com/index/animating-worlds
+- [News][🟢一次] Zuora、Amazon Bedrockでインシデント対応AIエージェントを高度化 — https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai
+- [News][🟢一次] Bedrockとセマンティックキャッシュで動くSQLエージェントの構築法 — https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock
+- [News][🟢一次] AWS Quick、対話型BI移行機能でダッシュボード統合を自動化 — https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration
+- [News][🟢一次] OpenAI、AIエージェントチームの予期せぬ創造的・社会的行動を調査 — https://openai.com/index/surprising-agent-behavior-in-eim1
+- [News][🟢一次] HPE、AWS上のAIでマルチクラウドのコスト管理をセルフサービス化 — https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick
+- [News][🟢一次] 美容EC大手Nice One、Amazon Bedrockで高度なアラビア語検索を実現 — https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock
+- [News][🟢一次] コーディングエージェント向けDogwoodポリシー作成スキルが登場 — https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore
+- [News][🟢一次] シアトル初のアマゾンQuickユーザー会でエージェントAI活用を議論 — https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai
 
-全文: [`news/2026-12-23.md`](news/2026-12-23.md)
+全文: [`news/2026-12-24.md`](news/2026-12-24.md)
 <!--/LATEST-->
 
 ---
