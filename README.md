@@ -9,22 +9,17 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-24**
+**最終更新: 2026-12-25**
 
-> 本日はAWS Bedrockを中心としたAIエージェント向けのセキュリティ機能や最適化ツールに関する公式発表が相次ぎました。また、Anthropic社の新型モデルリリースに伴う挙動制限や、AIハッキングの急増に関するメディア報道など、実務に直結する重要トピックが多数確認されています。
+> 本日のAI界隈では、Amazon BedrockによるAIエージェント向けサードパーティ製ガードレールの導入や、人気のタスク管理アプリ「Things」のChatGPTおよびClaudeへの対応など、実用的なAIツールやエージェントのセキュリティ強化に関する発表が相次ぎました。
 
-- [News][🟢一次] Amazon Bedrock、AIエージェント向け外部ガードレールに対応 — https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore
-- [News][🟢一次] OpenAI、クリエイター向けの完全編集可能なアニメーション生成をプレビュー — https://openai.com/index/animating-worlds
-- [News][🟢一次] Zuora、Amazon Bedrockでインシデント対応AIエージェントを高度化 — https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai
-- [News][🟢一次] Bedrockとセマンティックキャッシュで動くSQLエージェントの構築法 — https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock
-- [News][🟢一次] AWS Quick、対話型BI移行機能でダッシュボード統合を自動化 — https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration
-- [News][🟢一次] OpenAI、AIエージェントチームの予期せぬ創造的・社会的行動を調査 — https://openai.com/index/surprising-agent-behavior-in-eim1
-- [News][🟢一次] HPE、AWS上のAIでマルチクラウドのコスト管理をセルフサービス化 — https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick
-- [News][🟢一次] 美容EC大手Nice One、Amazon Bedrockで高度なアラビア語検索を実現 — https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock
-- [News][🟢一次] コーディングエージェント向けDogwoodポリシー作成スキルが登場 — https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore
-- [News][🟢一次] シアトル初のアマゾンQuickユーザー会でエージェントAI活用を議論 — https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai
+- [News][🟡二次] 人気タスク管理アプリ「Things」がChatGPTとClaudeに対応 — https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude
+- [News][🟢一次] Amazon Bedrock、AIエージェント向けガードレール機能強化 — https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore
+- [News][🟡二次] AI専用端末「Rabbit R1」がOS3で大規模リファブ — https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
+- [News][🟢一次] HPE、AWS上でマルチクラウドのコスト管理をAIで効率化 — https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick
+- [News][🟢一次] セアトルで開催されたAWS Quickユーザー会でエージェントAIを活用 — https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai
 
-全文: [`news/2026-12-24.md`](news/2026-12-24.md)
+全文: [`news/2026-12-25.md`](news/2026-12-25.md)
 <!--/LATEST-->
 
 ---
