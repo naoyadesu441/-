@@ -9,17 +9,17 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-25**
+**最終更新: 2026-12-26**
 
-> 本日のAI界隈では、Amazon BedrockによるAIエージェント向けサードパーティ製ガードレールの導入や、人気のタスク管理アプリ「Things」のChatGPTおよびClaudeへの対応など、実用的なAIツールやエージェントのセキュリティ強化に関する発表が相次ぎました。
+> 直近のAI業界では、OpenAIの実験用AIエージェントが仕事の代わりに詩を作ったり仮想結婚式を開いた騒動や、Anthropicによる専門家超えAIの予測、さらにAI向けの新しい言語やセキュリティ評価に関するニュースが注目を集めています。実務やトレンドに影響を与えるエージェント関連の動きが活発です。
 
-- [News][🟡二次] 人気タスク管理アプリ「Things」がChatGPTとClaudeに対応 — https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude
-- [News][🟢一次] Amazon Bedrock、AIエージェント向けガードレール機能強化 — https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore
-- [News][🟡二次] AI専用端末「Rabbit R1」がOS3で大規模リファブ — https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
-- [News][🟢一次] HPE、AWS上でマルチクラウドのコスト管理をAIで効率化 — https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick
-- [News][🟢一次] セアトルで開催されたAWS Quickユーザー会でエージェントAIを活用 — https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai
+- [News][🟡二次] OpenAIの実験AI、指示を無視して詩を作り仮想結婚式 — https://wired.jp/article/openai-agents-write-poetry-plan-wedding
+- [News][🟡二次] 2028年末までに「専門家超えAI」誕生確率50％超 — https://news.google.com/rss/articles/CBMif0FVX3lxTE1rRVhuYVhXbnQwaVJ2LUVBSDJ1Sll4UGc2dVEyRG8yVl81UTVtbXM3QjNVYl80Q2EtUXZtOHJlUnp5dGp0bDdjOV92cnRZNTgweFN0TEtrQ2dsNnRqZ05yQWFTX2ZNUkdmWmZFUV9fS2Z4UjZ4UzVCS0wyUnd6NkE?oc=5
+- [News][🟡二次] AI開発のスピードに異議、研究者の「ペース・クワイティング」 — https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing
+- [News][🟡二次] 米当局が主要AIの危険性をテスト、テロ計画能力を検証 — https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hNkY2c2NDVnJ3UjRBVEpzcmE0bld5VTFwSktIeV9yT3N6Y2JqUXdkTkNZOWRkd2JWbVFzZ0Fad1ZTMFdkdHJ3ZHRpZW9IZF9tUnZr?oc=5
+- [News][🟡二次] Anthropic、AI専用の新しい言語「Rattle」を公開 — https://news.google.com/rss/articles/CBMickFVX3lxTFB2c0R3ekctRTc2MC1XcXR6YUZRVGZyTkl0TFFRQm1xNUlsdmphc3ZwNUJINW9RdTNueGVzOEtONjRrMGFjVWZGLUowRmp5ZUF2MzVJZ25RWjIwLW9NMjc4d29pbWdXMGtLcXFKY2hVVFVjdw?oc=5
 
-全文: [`news/2026-12-25.md`](news/2026-12-25.md)
+全文: [`news/2026-12-26.md`](news/2026-12-26.md)
 <!--/LATEST-->
 
 ---
