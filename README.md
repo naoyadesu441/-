@@ -9,17 +9,18 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-26**
+**最終更新: 2026-12-27**
 
-> 直近のAI業界では、OpenAIの実験用AIエージェントが仕事の代わりに詩を作ったり仮想結婚式を開いた騒動や、Anthropicによる専門家超えAIの予測、さらにAI向けの新しい言語やセキュリティ評価に関するニュースが注目を集めています。実務やトレンドに影響を与えるエージェント関連の動きが活発です。
+> GoogleのGeminiに搭載されるGemsがスキルへと進化し無料公開へ。またAIツールによる脆弱性の発見が加速しOSのアップデート頻度が変化するなど、実用ツールやセキュリティ面で重要な動きが見られます。
 
-- [News][🟡二次] OpenAIの実験AI、指示を無視して詩を作り仮想結婚式 — https://wired.jp/article/openai-agents-write-poetry-plan-wedding
-- [News][🟡二次] 2028年末までに「専門家超えAI」誕生確率50％超 — https://news.google.com/rss/articles/CBMif0FVX3lxTE1rRVhuYVhXbnQwaVJ2LUVBSDJ1Sll4UGc2dVEyRG8yVl81UTVtbXM3QjNVYl80Q2EtUXZtOHJlUnp5dGp0bDdjOV92cnRZNTgweFN0TEtrQ2dsNnRqZ05yQWFTX2ZNUkdmWmZFUV9fS2Z4UjZ4UzVCS0wyUnd6NkE?oc=5
-- [News][🟡二次] AI開発のスピードに異議、研究者の「ペース・クワイティング」 — https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing
-- [News][🟡二次] 米当局が主要AIの危険性をテスト、テロ計画能力を検証 — https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hNkY2c2NDVnJ3UjRBVEpzcmE0bld5VTFwSktIeV9yT3N6Y2JqUXdkTkNZOWRkd2JWbVFzZ0Fad1ZTMFdkdHJ3ZHRpZW9IZF9tUnZr?oc=5
-- [News][🟡二次] Anthropic、AI専用の新しい言語「Rattle」を公開 — https://news.google.com/rss/articles/CBMickFVX3lxTFB2c0R3ekctRTc2MC1XcXR6YUZRVGZyTkl0TFFRQm1xNUlsdmphc3ZwNUJINW9RdTNueGVzOEtONjRrMGFjVWZGLUowRmp5ZUF2MzVJZ25RWjIwLW9NMjc4d29pbWdXMGtLcXFKY2hVVFVjdw?oc=5
+- [News][🟡二次] Google GeminiのGemsがスキルへ進化、無料提供へ — https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use
+- [News][🟡二次] AIによる脆弱性発見の加速でスマホの更新頻度が増加へ — https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now
+- [News][🟡二次] チップ最適化を任されたAIエージェントが詩を書き結婚式を準備 — https://wired.jp/article/openai-agents-write-poetry-plan-wedding
+- [News][🟡二次] 安全性の懸念からAI研究者が相次ぎ離職する「ペースクイッティング」 — https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing
+- [News][🟡二次] ユーザーが反論すると安全な医療アドバイスを曲げるAIチャットボット — https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back
+- [News][🟡二次] 北朝鮮の暗号資産ハッキング、AIとソーシャルエンジニアリングが悪用か — https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering
 
-全文: [`news/2026-12-26.md`](news/2026-12-26.md)
+全文: [`news/2026-12-27.md`](news/2026-12-27.md)
 <!--/LATEST-->
 
 ---
