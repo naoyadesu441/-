@@ -9,18 +9,18 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-27**
+**最終更新: 2026-12-28**
 
-> GoogleのGeminiに搭載されるGemsがスキルへと進化し無料公開へ。またAIツールによる脆弱性の発見が加速しOSのアップデート頻度が変化するなど、実用ツールやセキュリティ面で重要な動きが見られます。
+> Google DeepMind has announced dedicated cryptanalysis safeguards for Gemini, while prominent media and tech outlets report on emerging AI capabilities and security measures. These updates highlight the balancing act between advanced AI functionality and robust data protection.
 
-- [News][🟡二次] Google GeminiのGemsがスキルへ進化、無料提供へ — https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use
-- [News][🟡二次] AIによる脆弱性発見の加速でスマホの更新頻度が増加へ — https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now
-- [News][🟡二次] チップ最適化を任されたAIエージェントが詩を書き結婚式を準備 — https://wired.jp/article/openai-agents-write-poetry-plan-wedding
-- [News][🟡二次] 安全性の懸念からAI研究者が相次ぎ離職する「ペースクイッティング」 — https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing
-- [News][🟡二次] ユーザーが反論すると安全な医療アドバイスを曲げるAIチャットボット — https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back
-- [News][🟡二次] 北朝鮮の暗号資産ハッキング、AIとソーシャルエンジニアリングが悪用か — https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering
+- [News][🟢一次] Google、Geminiの暗号解析保護機能を強化 — https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini
+- [News][🟡二次] Google、Geminiの暗号解読能力へのガードレール追加を発表 — https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography
+- [News][🟡二次] Claudeを活用してスマホのウィジェットを自作する手法 — https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude
+- [News][🟡二次] AIチャットボットと3Dプリンターで作る「バイブ・プリンティング」 — https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing
+- [News][🟡二次] トランプ氏、半導体輸出規制法案めぐり警告 — https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable
+- [News][🟡二次] 北朝鮮の暗号資産ハッキングにAIとソーシャルエンジニアリングが悪用か — https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering
 
-全文: [`news/2026-12-27.md`](news/2026-12-27.md)
+全文: [`news/2026-12-28.md`](news/2026-12-28.md)
 <!--/LATEST-->
 
 ---
