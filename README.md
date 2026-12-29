@@ -9,18 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-28**
+**最終更新: 2026-12-29**
 
-> Google DeepMind has announced dedicated cryptanalysis safeguards for Gemini, while prominent media and tech outlets report on emerging AI capabilities and security measures. These updates highlight the balancing act between advanced AI functionality and robust data protection.
+> Amazon BedrockがOpenAIエージェントのマネージド対応やMCPゲートウェイの提供を開始するなど、実務向けのAIエージェント運用インフラが大きく進化しています。一方で、AIエージェントへの銀行口座情報の共有などに対するセキュリティ警告も出ており、安全な活用管理が重要になっています。
 
-- [News][🟢一次] Google、Geminiの暗号解析保護機能を強化 — https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini
-- [News][🟡二次] Google、Geminiの暗号解読能力へのガードレール追加を発表 — https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography
-- [News][🟡二次] Claudeを活用してスマホのウィジェットを自作する手法 — https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude
-- [News][🟡二次] AIチャットボットと3Dプリンターで作る「バイブ・プリンティング」 — https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing
-- [News][🟡二次] トランプ氏、半導体輸出規制法案めぐり警告 — https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable
-- [News][🟡二次] 北朝鮮の暗号資産ハッキングにAIとソーシャルエンジニアリングが悪用か — https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering
+- [News][🟡二次] AIにメール受信トレイの管理を完全に任せる時代へ — https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents
+- [News][🟢一次] Amazon Bedrock、OpenAIエージェントのマネージド提供を開始 — https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview
+- [News][🟡二次] 2027年のAI普及がもたらすプログラマーの雇用とセキュリティ — https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch
+- [News][🟡二次] トランプ大統領、厳格なAIチップ輸出規制法案を成立へ — https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+- [News][🟡二次] AIの普及が文章の世界に対する信頼を揺るがした2026年 — https://www.theverge.com/tech/1062023/pangram-ai-writing-2026
+- [News][🟢一次] AWS、Bedrock AgentCoreでMCPゲートウェイを構築 — https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore
+- [News][🟡二次] Perplexityが挑戦するフロンティアAIモデルの能力測定 — https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots
+- [News][🟡二次] OpenAIが自社プロダクトを拡大する中でのAI起業家の教訓 — https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027
+- [News][🟢一次] Amazon Bedrockのモデルライフサイクル管理設計ガイド — https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock
+- [News][🟢一次] Google検索で2027年の目標達成をサポートする新機能 — https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027
 
-全文: [`news/2026-12-28.md`](news/2026-12-28.md)
+全文: [`news/2026-12-29.md`](news/2026-12-29.md)
 <!--/LATEST-->
 
 ---
