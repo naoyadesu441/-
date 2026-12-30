@@ -9,22 +9,16 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-29**
+**最終更新: 2026-12-30**
 
-> Amazon BedrockがOpenAIエージェントのマネージド対応やMCPゲートウェイの提供を開始するなど、実務向けのAIエージェント運用インフラが大きく進化しています。一方で、AIエージェントへの銀行口座情報の共有などに対するセキュリティ警告も出ており、安全な活用管理が重要になっています。
+> 今回はGoogleの主要なAIプロダクトや最新の機能発表に関する公式情報、および実用的なAIエージェントの運用管理手法に焦点を当てています。特に開発者やマーケターが実務で活用できるインフラ・効率化に関する一次確認済みのトピックが充実しています。
 
-- [News][🟡二次] AIにメール受信トレイの管理を完全に任せる時代へ — https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents
-- [News][🟢一次] Amazon Bedrock、OpenAIエージェントのマネージド提供を開始 — https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview
-- [News][🟡二次] 2027年のAI普及がもたらすプログラマーの雇用とセキュリティ — https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch
-- [News][🟡二次] トランプ大統領、厳格なAIチップ輸出規制法案を成立へ — https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
-- [News][🟡二次] AIの普及が文章の世界に対する信頼を揺るがした2026年 — https://www.theverge.com/tech/1062023/pangram-ai-writing-2026
-- [News][🟢一次] AWS、Bedrock AgentCoreでMCPゲートウェイを構築 — https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore
-- [News][🟡二次] Perplexityが挑戦するフロンティアAIモデルの能力測定 — https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots
-- [News][🟡二次] OpenAIが自社プロダクトを拡大する中でのAI起業家の教訓 — https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027
-- [News][🟢一次] Amazon Bedrockのモデルライフサイクル管理設計ガイド — https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock
-- [News][🟢一次] Google検索で2027年の目標達成をサポートする新機能 — https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027
+- [News][🟢一次] Google、12月の最新AIニュースとモデルを発表 — https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026
+- [News][🟢一次] Google、2026年の重大なAI発表60選を公開 — https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026
+- [News][🟢一次] Amazon Bedrock、AIエージェントの安全な機体アクセスを提供 — https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore
+- [News][🟢一次] AWS：AIエンジニア退職後も知見を継承する「Reuse Layer」 — https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room
 
-全文: [`news/2026-12-29.md`](news/2026-12-29.md)
+全文: [`news/2026-12-30.md`](news/2026-12-30.md)
 <!--/LATEST-->
 
 ---
