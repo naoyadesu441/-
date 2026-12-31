@@ -9,16 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-30**
+**最終更新: 2026-12-31**
 
-> 今回はGoogleの主要なAIプロダクトや最新の機能発表に関する公式情報、および実用的なAIエージェントの運用管理手法に焦点を当てています。特に開発者やマーケターが実務で活用できるインフラ・効率化に関する一次確認済みのトピックが充実しています。
+> 本日のAI界隈では、大手クラウドやプラットフォームにおける実践的なAIエージェントの活用事例や、マルチモーダル、動画理解、長期記憶・文脈保持といった実務的課題に対するアプローチの発表が目立ちます。特に実業務の自動化やツール連携の効率化に直結する研究・アップデートが注目されています。
 
-- [News][🟢一次] Google、12月の最新AIニュースとモデルを発表 — https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026
-- [News][🟢一次] Google、2026年の重大なAI発表60選を公開 — https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026
-- [News][🟢一次] Amazon Bedrock、AIエージェントの安全な機体アクセスを提供 — https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore
-- [News][🟢一次] AWS：AIエンジニア退職後も知見を継承する「Reuse Layer」 — https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room
+- [News][🟢一次] Amazon Bedrockを活用した物流MCPサーバーの構築 — https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore
+- [News][🟢一次] Dropbox、AWSを活用した製品ローンチプロセスの自動化 — https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick
+- [News][🟢一次] ベンガルールで開催されたAWS Quickユーザーグループの動向 — https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru
+- [News][🟢一次] Amazon SageMaker、HyperPodクラスター向けの最適化機能を提供 — https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters
+- [Paper][🟢一次] 長期対話エージェント向け軽量グラフメモリ「LGMem」 — https://arxiv.org/abs/2612.48131v1
+- [Paper][🟢一次] マルチステップAIエージェントの不確実性認識型リスク制御 — https://arxiv.org/abs/2612.48205v1
+- [Paper][🟢一次] 手書きスケッチからのコード生成を統合評価する「SketchFactory」 — https://arxiv.org/abs/2612.47949v1
+- [Paper][🟢一次] ビデオエージェントの視覚的証拠の効率的取得手法に関する研究 — https://arxiv.org/abs/2612.48290v1
+- [Paper][🟢一次] AIエージェントの自律的研究能力を評価するベンチマーク — https://arxiv.org/abs/2612.48285v1
+- [Paper][🟢一次] 競合エビデンスに基づくロバストな長文脈推論の学習手法 — https://arxiv.org/abs/2612.48128v1
 
-全文: [`news/2026-12-30.md`](news/2026-12-30.md)
+全文: [`news/2026-12-31.md`](news/2026-12-31.md)
 <!--/LATEST-->
 
 ---
