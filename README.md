@@ -9,22 +9,22 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2026-12-31**
+**最終更新: 2027-01-01**
 
-> 本日のAI界隈では、大手クラウドやプラットフォームにおける実践的なAIエージェントの活用事例や、マルチモーダル、動画理解、長期記憶・文脈保持といった実務的課題に対するアプローチの発表が目立ちます。特に実業務の自動化やツール連携の効率化に直結する研究・アップデートが注目されています。
+> Amazon has introduced Adaptive Volumes to reduce EBS storage costs based on actual usage rather than provisioned capacity. Meanwhile, academic research highlights emerging AI frontiers, including agent safety, multi-agent frameworks, and improved efficiency for large language models.
 
-- [News][🟢一次] Amazon Bedrockを活用した物流MCPサーバーの構築 — https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore
-- [News][🟢一次] Dropbox、AWSを活用した製品ローンチプロセスの自動化 — https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick
-- [News][🟢一次] ベンガルールで開催されたAWS Quickユーザーグループの動向 — https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru
-- [News][🟢一次] Amazon SageMaker、HyperPodクラスター向けの最適化機能を提供 — https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters
-- [Paper][🟢一次] 長期対話エージェント向け軽量グラフメモリ「LGMem」 — https://arxiv.org/abs/2612.48131v1
-- [Paper][🟢一次] マルチステップAIエージェントの不確実性認識型リスク制御 — https://arxiv.org/abs/2612.48205v1
-- [Paper][🟢一次] 手書きスケッチからのコード生成を統合評価する「SketchFactory」 — https://arxiv.org/abs/2612.47949v1
-- [Paper][🟢一次] ビデオエージェントの視覚的証拠の効率的取得手法に関する研究 — https://arxiv.org/abs/2612.48290v1
-- [Paper][🟢一次] AIエージェントの自律的研究能力を評価するベンチマーク — https://arxiv.org/abs/2612.48285v1
-- [Paper][🟢一次] 競合エビデンスに基づくロバストな長文脈推論の学習手法 — https://arxiv.org/abs/2612.48128v1
+- [News][🟢一次] Amazon EBS Adaptive Volumes：ストレージ費用を効率化 — https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform
+- [Paper][🟢一次] AgentS2Range：AIエージェントのサイバー攻撃リスク評価 — https://arxiv.org/abs/2612.50228v1
+- [Paper][🟢一次] FD-ToolBench：フルデュプレックス音声エージェントの評価 — https://arxiv.org/abs/2612.50110v1
+- [Paper][🟢一次] AIエージェントの報酬ハッキング抑制に関する研究 — https://arxiv.org/abs/2612.49975v1
+- [Paper][🟢一次] HeurTS：LLMによる時系列予測の自動プログラム生成 — https://arxiv.org/abs/2612.50186v1
+- [Paper][🟢一次] LLMの不確実性自己認識を高めるトレーニング手法 — https://arxiv.org/abs/2612.50123v1
+- [Paper][🟢一次] C3P：ローカルアテンションデコーダ向けキャッシュ高速化 — https://arxiv.org/abs/2612.50232v1
+- [Paper][🟢一次] EvoCost：ハネス自己進化によるコスト効率の高いAIエージェント — https://arxiv.org/abs/2612.50163v1
+- [Paper][🟢一次] DChord：構造化生成向けスキーマ認識型推論デコード — https://arxiv.org/abs/2612.49951v1
+- [Paper][🟢一次] BatchBench：GUIエージェントの適応型バッチ処理評価 — https://arxiv.org/abs/2612.50070v1
 
-全文: [`news/2026-12-31.md`](news/2026-12-31.md)
+全文: [`news/2027-01-01.md`](news/2027-01-01.md)
 <!--/LATEST-->
 
 ---
