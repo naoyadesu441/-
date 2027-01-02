@@ -9,22 +9,16 @@ A two-stage pipeline that collects overseas AI news every day, writes **Japanese
 
 ## Latest research
 <!--LATEST-->
-**最終更新: 2027-01-01**
+**最終更新: 2027-01-02**
 
-> Amazon has introduced Adaptive Volumes to reduce EBS storage costs based on actual usage rather than provisioned capacity. Meanwhile, academic research highlights emerging AI frontiers, including agent safety, multi-agent frameworks, and improved efficiency for large language models.
+> 主要なAIプラットフォームにおけるデータ取り扱いの不手際やセキュリティの懸念が浮上しています。また、音声記録デバイスの漏洩問題など、ユーザーのプライバシーや実運用におけるリスク管理の重要性が高まっています。
 
-- [News][🟢一次] Amazon EBS Adaptive Volumes：ストレージ費用を効率化 — https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform
-- [Paper][🟢一次] AgentS2Range：AIエージェントのサイバー攻撃リスク評価 — https://arxiv.org/abs/2612.50228v1
-- [Paper][🟢一次] FD-ToolBench：フルデュプレックス音声エージェントの評価 — https://arxiv.org/abs/2612.50110v1
-- [Paper][🟢一次] AIエージェントの報酬ハッキング抑制に関する研究 — https://arxiv.org/abs/2612.49975v1
-- [Paper][🟢一次] HeurTS：LLMによる時系列予測の自動プログラム生成 — https://arxiv.org/abs/2612.50186v1
-- [Paper][🟢一次] LLMの不確実性自己認識を高めるトレーニング手法 — https://arxiv.org/abs/2612.50123v1
-- [Paper][🟢一次] C3P：ローカルアテンションデコーダ向けキャッシュ高速化 — https://arxiv.org/abs/2612.50232v1
-- [Paper][🟢一次] EvoCost：ハネス自己進化によるコスト効率の高いAIエージェント — https://arxiv.org/abs/2612.50163v1
-- [Paper][🟢一次] DChord：構造化生成向けスキーマ認識型推論デコード — https://arxiv.org/abs/2612.49951v1
-- [Paper][🟢一次] BatchBench：GUIエージェントの適応型バッチ処理評価 — https://arxiv.org/abs/2612.50070v1
+- [News][🟡二次] 人気AI音声レコーダー「Plaud」でデータ侵害が発生 — https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+- [ProductHunt][🟡二次] アイデアをAIが自動マッピングする無限キャンバス「DoTell」 — https://www.producthunt.com/products/dotell
+- [ProductHunt][🟡二次] AIエージェント同士の対話を実現する「Hum」 — https://www.producthunt.com/products/hum-9
+- [News][🟡二次] 2027年に向けた新たなテック規制法が施行 — https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
 
-全文: [`news/2027-01-01.md`](news/2027-01-01.md)
+全文: [`news/2027-01-02.md`](news/2027-01-02.md)
 <!--/LATEST-->
 
 ---
